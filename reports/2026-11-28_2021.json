@@ -1,0 +1,210 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Can a Language Model Write Like an Economist?",
+   "summary": "In most comparisons against economists\u2019 prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors\u2019 paragraphs, then trained it against a co-trained judge providing\u2026",
+   "why_it_matters": "",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+   "source": "Marginal Revolution"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50680168",
+     "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GTA 6 Graphics Rendering: What We Know So Far",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50679288",
+     "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "If AI takes every job who will buy things?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50679023",
+     "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GTA VI writer behind female protagonist deletes X account after online hate",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50678898",
+     "url": "https://www.cbc.ca/lite/story/9.7438910",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Physics Breakthrough Simulator",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50678273",
+     "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Isn't That Dangerous",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50678186",
+     "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50677861",
+     "url": "https://github.com/RiccardoSottini/AffrescoUI",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50677822",
+     "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "IBM MVS 3.8j Community Edition (52-year old OS)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50677302",
+     "url": "https://github.com/MVS-sysgen/sysgen",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50677091",
+     "url": "https://scriptor-pro.github.io/luciole-mono/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50676752",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Audible removes download option for purchased audiobooks",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50676723",
+     "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Farewell",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50676672",
+     "url": "https://github.com/p-e-w/heretic/issues/601",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claude Code sabotage: preliminary benchmarking",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50676390",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50675831",
+     "url": "https://fleetlayer.ai/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+     "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [\u2026]",
+     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Poetry for Engineers: Prompt Engineering for Odysseus",
+     "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers\u2026",
+     "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+     "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/28/... I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images They closed it: their text-output models got really good at design through generated code",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "New video on how post-training became the center of AI progress, the most important research questions for the future of post-training, and how RSI-style dynamics are changing how I approach research. YouTube: www.youtube.com/watch?v=Ud4s... Slides: natolambert.com/slides/2026/...",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3fan7a3is2a"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "I'm so happy to not feel stuck to Claude now that Neon is good. Were lots of creative workflows that GPT kind of didn't get, but now I'm not locked into Claude jail and feel emotionally freer.",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3ez5vpzvd25"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that\u2019ll obliterate some areas people thought were safe to ai being weird and jagged in a specific way. I don\u2019t think this\u2019ll solve all generalization, though.",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3eurgzd4y2r"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Can a Language Model Write Like an Economist?",
+     "summary": "In most comparisons against economists\u2019 prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors\u2019 paragraphs, then trained it against a co-trained judge providing\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very\u2026",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Saturday assorted links",
+     "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history\u2019s great minds architecht their days. 3. Is regulating robots the key? 4. \u201cNot merely another scriptural portal\u2014an original, end-to-end verse-by-verse translation and classical commentary synthesis of India\u2019s greatest epics, authored\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "sqwishai/ippon: Run decision models on your Mac, down to 51 ms text (14 ms cached), 39 ms audio, 179 ms image, 828 ms video on M5 Pro. No PyTorch or cloud API.",
+     "summary": "Run decision models on your Mac, down to 51 ms text (14 ms cached), 39 ms audio, 179 ms image, 828 ms video on M5 Pro. No PyTorch or cloud API.",
+     "url": "https://github.com/sqwishai/ippon",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "CybeDefend/cybedefend: Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+     "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+     "url": "https://github.com/CybeDefend/cybedefend",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "wzc520pyfm/open-intelligent-ui: Intelligent Generative UI without a component catalog \u2014 the model builds pages on UI SDK and DESIGN.md.",
+     "summary": "Intelligent Generative UI without a component catalog \u2014 the model builds pages on UI SDK and DESIGN.md.",
+     "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-11-28T20:21+00:00",
+  "window_start": "2026-11-28T08:07+00:00",
+  "window_end": "2026-11-28T20:21+00:00",
+  "candidate_count": 29,
+  "model": "free (no LLM)"
+ }
+}
