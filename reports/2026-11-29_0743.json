@@ -1,0 +1,93 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Can America grow its way out of debt?",
+   "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that \u201can additional half percentage point of annual\u2026",
+   "why_it_matters": "",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+   "source": "Marginal Revolution"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Cryptography Incident Review Group",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50683945",
+     "url": "https://cirg.org/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50682897",
+     "url": "https://github.com/Zabaca/peat",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "PocketBase has moved off GitHub",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50682659",
+     "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50682432",
+     "url": "https://trost.co/venndetta/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Archive95, an independent archive of the early web",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50682132",
+     "url": "https://archive95.net/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+     "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs. It may be making a difference, but China\u2019s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3gfjqsx322b"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Can America grow its way out of debt?",
+     "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that \u201can additional half percentage point of annual\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "CodeGeek04/agent-desktop-fleet: Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+     "summary": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+     "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "caglarsu/ai-coders-library: Curated AI skills, tools and workflows for AI-assisted developers",
+     "summary": "Curated AI skills, tools and workflows for AI-assisted developers",
+     "url": "https://github.com/caglarsu/ai-coders-library",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-11-29T07:43+00:00",
+  "window_start": "2026-11-28T20:21+00:00",
+  "window_end": "2026-11-29T07:43+00:00",
+  "candidate_count": 10,
+  "model": "free (no LLM)"
+ }
+}
