@@ -1,0 +1,816 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+   "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay.",
+   "why_it_matters": "",
+   "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+   "source": "ChinaTalk"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "TinyGo 0.45.0",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50724771",
+     "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Repository Is Maintained by the New Official Heretic Community",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50724245",
+     "url": "https://github.com/Vinay-Umrethe/heretic",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50721971",
+     "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The Moat Is Sinking",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50721809",
+     "url": "https://sharamp.com/personal/moat/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Character.AI to auction chats from 2.1M minors\u2019 accounts, 42 AGs sue to stop it",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50721170",
+     "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Jovial J73 Compiler",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50721114",
+     "url": "https://github.com/Zaneham/jovial-compiler",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GTA 6 and the weaponization of copyright",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50720975",
+     "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50718594",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50718441",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50718402",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50717614",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50717029",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Who is hiring? (December 2026)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50716606",
+     "url": "https://news.ycombinator.com/item?id=50716606",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50715415",
+     "url": "https://gomodel.enterpilot.io/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50713966",
+     "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research\u2026",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "The unfolding Jensen Huang scandal: a timeline",
+     "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "You can now use Claude by talking to your Apple Watch",
+     "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+     "summary": "\u201cWe\u2019re going through a fundamental shift in developing and building software,\u201d said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, \u201cdevelopers were programming logic and instructions into\u2026",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+     "summary": "Putting agents to work requires secure, trusted infrastructure \u2014 and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company\u2019s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. \u201cAgents are the new applications\u2026",
+     "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "Google will allow you to opt out of AI training without losing your search history",
+     "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\"\u2026",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+     "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA\u2019s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and\u2026",
+     "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
+     "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+     "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "There\u2019s a lot of open-source robotics data all of a sudden",
+     "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+     "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
+     "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to\u2026",
+     "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Elon Musk\u2019s Neuralink Widens Its Lead in the Brain Implant Race",
+     "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+     "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+     "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Meta\u2019s Muse Charm is officially on sale",
+     "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+     "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+     "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+     "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers\u2019 access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give\u2026",
+     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+     "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
+     "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+     "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Muse Charm launches this week, and it\u2019s going on sale today",
+     "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi.\u2026",
+     "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "US judge admonishes lawyer who \u2018almost entirely depended\u2019 on real-time AI use in court",
+     "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+     "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "summary": "",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "source": "Google DeepMind"
+    },
+    {
+     "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "source": "Google DeepMind"
+    },
+    {
+     "headline": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+     "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there\u2019s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers\u2019 plain-English rules into mathematically verifiable policies\u2026",
+     "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "OpenAI and AWS expand partnership at re:Invent",
+     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "\u2018Get a Grip!\u2019 David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+     "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+     "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Google expands its tools for publishers as search traffic dries up",
+     "summary": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+     "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+     "summary": "",
+     "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+     "summary": "",
+     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "Read Jensen Huang\u2019s opening remarks to Congress: \u2018I made serious mistakes\u2019",
+     "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his\u2026",
+     "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Huang defends China chip strategy, denies national security violations",
+     "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Building the next cognitive network",
+     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and\u2026",
+     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+     "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [\u2026]",
+     "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+     "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+     "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Securing the enterprise with AI detection and response",
+     "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities,\u2026",
+     "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Voxtral Transcribe 3: Under the hood.",
+     "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+     "source": "Mistral AI"
+    },
+    {
+     "headline": "Raising the stakes for enterprise networks with AI modernization",
+     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than\u2026",
+     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Valve cancels indie game showcase amid a deluge of AI slop",
+     "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions,\u2026",
+     "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Hunter Schafer and Michelle Yeoh Are Sci-Fi\u2019s New Favorite Duo",
+     "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+     "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "The Inside Story of How \u2018Blade Runner 2099\u2019 Re-Creates One of Sci-Fi\u2019s Most Iconic Worlds",
+     "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a \u201csunshine noir\u201d look. The secret? No AI.",
+     "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "The most reasonable path for American open weights is for hyperscalers like Amazon, Microsoft, meta, Google to release strong models to support their cloud businesses (or products). Pleasant surprise with Ergo today by Amazon!",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n3njxfjfxa2w"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "I've fallen way behind on cataloging the improvements we've made to @datasetteproj this year so I'm trying something new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! www.youtube.com/watch?v=_M0V...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n3nifqs3g22q"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "In many fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) & after. Earlier work is interesting, but you accept flaws - they did the best they could! I that is how we are soon going to feel about everything pre-2026 as we re-examine with AI. Be kind.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3n55l5uds25"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "I'm still getting my head around this, but it looks like this is the introduction of private data to atproto - so you can host private data on your PDS (or on Bluesky's hosted PDS) and grant access to a specific selected group of other users",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n3n2qpk3vs2a"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+     "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay.",
+     "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "Henry Oliver on AI and writing styles",
+     "summary": "I have a more \u201cjagged\u201d view of this situation. Rather than \u201cAI is clearly able to beat a human being in a blinded test of writing ability\u201d I would say that a particular sub-set of modern writing is being taken over by AI submissions, or, perhaps, a sub-set of the literati who do the judging. [\u2026]\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Testing Greg Clark\u2019s views on genetics and social status",
+     "summary": "From a new NBER working paper by Zachary Ward: A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+     "summary": "arXiv:2612.00004v1 Announce Type: new Abstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation. Existing physics-informed learning\u2026",
+     "url": "https://arxiv.org/abs/2612.00004",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+     "summary": "arXiv:2612.00012v1 Announce Type: new Abstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs and its attributes\u2026",
+     "url": "https://arxiv.org/abs/2612.00012",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+     "summary": "arXiv:2612.00018v1 Announce Type: new Abstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision language models and\u2026",
+     "url": "https://arxiv.org/abs/2612.00018",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Relational State Memory: Remembering What Relationships Become",
+     "summary": "arXiv:2612.00020v1 Announce Type: new Abstract: A social agent may recall every interaction with a collaborator and still face a consequential question: should this person be entrusted with the next important deadline? Answering requires interpreting what repeated cooperation, conflict, and repair\u2026",
+     "url": "https://arxiv.org/abs/2612.00020",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+     "summary": "arXiv:2612.00081v1 Announce Type: new Abstract: Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and\u2026",
+     "url": "https://arxiv.org/abs/2612.00081",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+     "summary": "arXiv:2612.00095v1 Announce Type: new Abstract: This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet A.S., comprising 21,187 daily transaction\u2026",
+     "url": "https://arxiv.org/abs/2612.00095",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+     "summary": "arXiv:2612.00126v1 Announce Type: new Abstract: In 2026, the field of mathematics was completely transformed by AI. We believe that the systematic study of AI progress in mathematics will greatly enhance our understanding of both mathematics and AI itself. We make a first attempt at formalizing\u2026",
+     "url": "https://arxiv.org/abs/2612.00126",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Scaling Proactive Compute: When Agents Anticipate the Task",
+     "summary": "arXiv:2612.00191v1 Announce Type: new Abstract: Agents often have access to the context of their environment, like a code repository or a company's filesystem, even before the task arrives. Yet they spend much of their time waiting for the task to arrive and for each tool call to return. Agents\u2026",
+     "url": "https://arxiv.org/abs/2612.00191",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+     "summary": "arXiv:2612.00239v1 Announce Type: new Abstract: Impagliazzo, Paturi, and Saks (SICOMP 1997) proved that depth-$d$ threshold circuits with arbitrary real weights computing parity on $n$ bits require $n^{1+\\Omega(c^{-d})}$ wires for a constant $c$; the base quoted for the known bounds is $c =\u2026",
+     "url": "https://arxiv.org/abs/2612.00239",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+     "summary": "arXiv:2612.00262v1 Announce Type: new Abstract: Evaluating medical agents through patient simulation requires both clinical realism and experimental controllability. Existing patient simulators capture selected behaviors, but clinical communication research has not been systematically\u2026",
+     "url": "https://arxiv.org/abs/2612.00262",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+     "summary": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers,\u2026",
+     "url": "https://arxiv.org/abs/2612.00323",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+     "summary": "arXiv:2612.00337v1 Announce Type: new Abstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped, especially in low-resource, non-English domains. Expert validation is costly, LLM judge reliability and self-preference bias remain\u2026",
+     "url": "https://arxiv.org/abs/2612.00337",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+     "summary": "arXiv:2612.00339v1 Announce Type: new Abstract: Efficiency is the key to making agentic systems built on large language models (LLMs) affordable at scale. In this paper, we tackle a combination that is crucial to this goal: routing each request to a suitable LLM, and loading the right knowledge\u2026",
+     "url": "https://arxiv.org/abs/2612.00339",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Implementation Matters in Monitorability Evaluations",
+     "summary": "arXiv:2612.00347v1 Announce Type: new Abstract: Robustly monitoring AI systems' misbehavior is critical to preventing real-world harm. A monitor is an automatic mechanism which tries to detect when LLMs misbehave. To assess the ability of monitors to detect misbehavior, prior work has developed\u2026",
+     "url": "https://arxiv.org/abs/2612.00347",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
+     "summary": "arXiv:2612.00364v1 Announce Type: new Abstract: When reinforcement learning (RL) makes a language model better at math, does it teach the model where a solution needs a different choice, which choice to make there, or both? Earlier work observes that RL changes few tokens, mostly where the base\u2026",
+     "url": "https://arxiv.org/abs/2612.00364",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+     "summary": "arXiv:2612.00384v1 Announce Type: new Abstract: How can we transform an existing scientific laboratory into an autonomous one without the need to replace all current equipment and restructure the physical space? Most established laboratories are brownfield environments, meaning they contain a\u2026",
+     "url": "https://arxiv.org/abs/2612.00384",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+     "summary": "arXiv:2612.00409v1 Announce Type: new Abstract: Can a fact verifier lose the evidence for a conclusion even when the relevant abstract stays in view? We study this question on 20 SciFact claims, keeping two abstracts fixed and varying a third source, a procedural note. Qwen3-8B initially returns\u2026",
+     "url": "https://arxiv.org/abs/2612.00409",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+     "summary": "arXiv:2612.00411v1 Announce Type: new Abstract: Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a\u2026",
+     "url": "https://arxiv.org/abs/2612.00411",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "DRIFT: Unsupervised Unlearnable Segmentation via Semantic Structure Disruption",
+     "summary": "arXiv:2612.00438v1 Announce Type: new Abstract: Unlearnable examples (UEs) aim to prevent machine learning models from extracting useful information in protected training data. Extending UEs to segmentation is practically important but challenging, because pixel-level annotations are expensive to\u2026",
+     "url": "https://arxiv.org/abs/2612.00438",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
+     "summary": "arXiv:2612.00445v1 Announce Type: new Abstract: On-device virtual assistants run dozens of lightweight text classifiers--spanning intent detection, topic routing, sentiment analysis, and spam filtering---and the standard engineering solution is to train, store, and maintain one separate neural\u2026",
+     "url": "https://arxiv.org/abs/2612.00445",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Benchmarking Neural Networks on Formal Language Classes",
+     "summary": "arXiv:2612.00199v1 Announce Type: new Abstract: Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory offers a mature, rigorous framework for characterizing what kinds of problems they can solve. A large\u2026",
+     "url": "https://arxiv.org/abs/2612.00199",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+     "summary": "arXiv:2612.00242v1 Announce Type: new Abstract: Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another\u2026",
+     "url": "https://arxiv.org/abs/2612.00242",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+     "summary": "arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of\u2026",
+     "url": "https://arxiv.org/abs/2612.00254",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
+     "summary": "arXiv:2612.00376v1 Announce Type: new Abstract: Reliable artificial intelligence (AI) for safety-critical engineering requires accurate predictions and uncertainty-aware decision mechanisms that support human oversight. This study presents a trustworthy AI framework for aviation safety analysis\u2026",
+     "url": "https://arxiv.org/abs/2612.00376",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Do LLMs Know What They Have Seen?",
+     "summary": "arXiv:2612.00380v1 Announce Type: new Abstract: When a language model says a claim sounds familiar, has it learned the fact? This matters whenever a system lets that judgment decide whether to trust an answer or look it up. At four stages of training, we asked OLMo 2 13B how familiar factual\u2026",
+     "url": "https://arxiv.org/abs/2612.00380",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Learning Latent Moral Endorsement",
+     "summary": "arXiv:2612.00398v1 Announce Type: new Abstract: Moral Foundations Theory (MFT) explains differences in moral judgment across people and cultures, and its questionnaires are now widely used to assess human--LLM moral alignment across models and languages. Existing studies mostly summarize and\u2026",
+     "url": "https://arxiv.org/abs/2612.00398",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "AIDetx2: Lightweight and Explainable Detection of AI-Generated Text",
+     "summary": "arXiv:2612.00404v1 Announce Type: new Abstract: The evolution of Large Language Models (LLMs) has made it increasingly difficult to distinguish human-written from AI-generated text, raising concerns about the spread of misinformation and fake news and about academic and scientific integrity. To\u2026",
+     "url": "https://arxiv.org/abs/2612.00404",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "CogLLM: Predicting Human Reading Behavior Across Studies with Group-Level Reliability Ceilings",
+     "summary": "arXiv:2612.00486v1 Announce Type: new Abstract: Reading studies measure responses such as marking hard words, slowing down and reporting contradictions. We train CogLLM to predict group responses on 62 measures from 24 sources, preserving each response format and the text readers could see when\u2026",
+     "url": "https://arxiv.org/abs/2612.00486",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+     "summary": "arXiv:2612.00550v1 Announce Type: new Abstract: As agentic workloads demand ever longer contexts, the KV cache has become a major bottleneck in serving, since its memory limits how many requests a GPU can serve and how many earlier prompts stay cached for reuse. Training-free KV compression\u2026",
+     "url": "https://arxiv.org/abs/2612.00550",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+     "summary": "arXiv:2612.00597v1 Announce Type: new Abstract: LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased\u2026",
+     "url": "https://arxiv.org/abs/2612.00597",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "How Scoring Choices Affect Model Comparisons in Cross-Lingual Legal Document Classification",
+     "summary": "arXiv:2612.00615v1 Announce Type: new Abstract: Cross-lingual topic assignment allows a document service trained in one language to index texts written in another. We test how scoring rules affect model comparisons on matched English, German, and Polish versions of 600 European Union laws. For\u2026",
+     "url": "https://arxiv.org/abs/2612.00615",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher",
+     "summary": "arXiv:2612.00679v1 Announce Type: new Abstract: Reading interfaces could adapt to whether users read for comprehension or seek specific information. Recent work combines fixation-level gaze with contextual text, requiring fixation-to-word alignment and a language encoder at inference. We instead\u2026",
+     "url": "https://arxiv.org/abs/2612.00679",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+     "summary": "arXiv:2612.00779v1 Announce Type: new Abstract: Serving-side components of LLM inference have so far targeted speed, leaving output quality to the model. We propose the Quality Checker (QC), a form of intelligent inference serving: while the large model generates, the server hands each paragraph\u2026",
+     "url": "https://arxiv.org/abs/2612.00779",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Latent Tools and Latent Context: Grounding Generation in Deterministic Sources",
+     "summary": "arXiv:2612.00790v1 Announce Type: new Abstract: A generator's knowledge lives in its parameters, so knowledge that appeared after training or exists only inside an organization is out of its reach, and models often fabricate answers about it. We propose zmem, which lets the inference server supply\u2026",
+     "url": "https://arxiv.org/abs/2612.00790",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
+     "summary": "arXiv:2612.00801v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) enhances the reliability of large language models by grounding their outputs in external knowledge bases. However, the same retrieval interface can be exploited by knowledge extraction attacks (KEAs) to\u2026",
+     "url": "https://arxiv.org/abs/2612.00801",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+     "summary": "arXiv:2612.00868v1 Announce Type: new Abstract: Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant. Current models trade one use for the other: rerankers order well but decide poorly at one threshold,\u2026",
+     "url": "https://arxiv.org/abs/2612.00868",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Lost After the First Sentence: How Fine-Tuning Stores Facts",
+     "summary": "arXiv:2612.00901v1 Announce Type: new Abstract: Fine-tuning a language model on a document stores each fact by where it sits in that document, not by what it says. Existing methods undo this within a sentence, which lifts the reversal curse there; across sentences, both the extraction curse and\u2026",
+     "url": "https://arxiv.org/abs/2612.00901",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
+     "summary": "arXiv:2612.00912v1 Announce Type: new Abstract: In speech recognition, a recent framework for confidence estimation computes the probability of each word, when given the surrounding words. Unlike prior frameworks, this expresses a diversity of time alignments and implicit competing hypotheses, and\u2026",
+     "url": "https://arxiv.org/abs/2612.00912",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents",
+     "summary": "arXiv:2612.00940v1 Announce Type: new Abstract: Reasoning agents alternate between reasoning and tool execution, but each tool call adds waiting time to the agent's critical path. Speculative tool execution reduces this latency by predicting and executing calls during reasoning. Existing methods\u2026",
+     "url": "https://arxiv.org/abs/2612.00940",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
+     "summary": "arXiv:2612.00941v1 Announce Type: new Abstract: Enterprise data pipelines encode operational knowledge in multilingual scripts, yet coding and data agents struggle to recover the long-range dependencies, transformations, and aggregations needed to interpret derived columns. We present a\u2026",
+     "url": "https://arxiv.org/abs/2612.00941",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+     "summary": "arXiv:2612.00002v1 Announce Type: new Abstract: Approximate nearest-neighbor (ANN) search is a core component of retrieval-augmented generation, recommendation, and semantic search. Widely used graph-based methods such as HNSW achieve high recall and low latency when indexes and vectors reside in\u2026",
+     "url": "https://arxiv.org/abs/2612.00002",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+     "summary": "arXiv:2612.00003v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utility on transformers trained on scientific data remains underexplored. We extend the SAE-plus-causal-intervention toolkit to an epigenomics\u2026",
+     "url": "https://arxiv.org/abs/2612.00003",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+     "summary": "arXiv:2612.00005v1 Announce Type: new Abstract: Daily rainfall analyses for Bangladesh must reconcile coarse gauge analyses, satellite retrievals and two uneven national gauge networks. SURMA-Flow (Score-guided Unified Rainfall Modeling and Assimilation with Rectified Flow) separates a learned\u2026",
+     "url": "https://arxiv.org/abs/2612.00005",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+     "summary": "arXiv:2612.00007v1 Announce Type: new Abstract: Deep-learning emulators of planetary atmospheres are usually evaluated under conditions similar to those used for training, but their generalization to different climate regimes is largely untested. Early Mars provides a useful test case, as its\u2026",
+     "url": "https://arxiv.org/abs/2612.00007",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+     "summary": "arXiv:2612.00011v1 Announce Type: new Abstract: Multi-agent reinforcement learning (MARL) with centralised training and decentralised execution (CTDE) can synthesise decentralised policies feasible for on-board execution. We investigate whether control barrier functions (CBFs) can be used with\u2026",
+     "url": "https://arxiv.org/abs/2612.00011",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "PatientSpace: A multimodal graph-based latent representation framework for modeling neurodegenerative disease heterogeneity",
+     "summary": "arXiv:2612.00036v1 Announce Type: new Abstract: Neurodegenerative diseases such as Alzheimer's disease (AD) and frontotemporal dementia (FTD) exhibit substantial biological and clinical heterogeneity, complicating diagnosis, subtype characterization, and prediction of disease progression. We\u2026",
+     "url": "https://arxiv.org/abs/2612.00036",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "SDVD Fine-Tuning with One Trainable Scale per Singular Value",
+     "summary": "arXiv:2612.00071v1 Announce Type: new Abstract: An adapter with a small trainable budget must allocate its parameters to update directions that matter for the task. We introduce Singular Diagonal Value Decomposition (SDVD), which adapts a frozen projection as U diag(ell) Sigma V^T with one\u2026",
+     "url": "https://arxiv.org/abs/2612.00071",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
+     "summary": "arXiv:2612.00074v1 Announce Type: new Abstract: Deploying large language models (LLMs) in enterprise workflows requires redacting sensitive spans before documents cross organizational boundaries. Existing de-identification pipelines face a sharp trade-off: rule-hybrid systems (Presidio) and\u2026",
+     "url": "https://arxiv.org/abs/2612.00074",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+     "summary": "December 1, 2026 \u2014 Amazon, the open frontier lab?",
+     "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+     "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be\u2026",
+     "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "datasette 1.0a46",
+     "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format\u2026",
+     "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "ty 1.0",
+     "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x\u2026",
+     "url": "https://simonwillison.net/2026/Dec/1/ty/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "AT Protocol: The Spaces Public Beta is Now Live",
+     "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for\u2026",
+     "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "How Gemini 4 Put Google DeepMind Back at the Frontier \u2014 Melvin Johnson & Omar Sanseviero",
+     "summary": "Google DeepMind\u2019s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+     "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Michael Caine, RIP",
+     "summary": "Sleuth (1972) is a wonderful movie. Of course he had many others. The post Michael Caine, RIP appeared first on Marginal REVOLUTION .",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Tuesday assorted links",
+     "summary": "1. A quick take on post-quantum lattice-based algorithms. 2. Is this the socialist left-wing vision for Europe? How about financial repression, implied tax hikes, partial default on debt, inflation, and then\u2026what\u2026? \u201cNational sovereignty\u201d? \u201cCall the opponents fascists\u201d? Avoid \u201causterity\u201d by\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Quoting Josh Dunsterville",
+     "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX \u2014 Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok\u2026",
+     "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "How do you know what to ask AI",
+     "summary": "Nobody taught us how to Google",
+     "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+     "source": "Ben's Bites"
+    },
+    {
+     "headline": "The Further Misadventures of Cliff Booth",
+     "summary": "The Further Mis-Adventures of Cliff Booth\u2014written by Quentin Tarantino and directed by David Fincher\u2014is a sequel of sorts to Once Upon a Time\u2026 in Hollywood, and it\u2019s a blast: a thoroughly enjoyable 2 hours and 21 minutes of \u201cthey don\u2019t make \u2019em like this anymore\u201d filmmaking. At 62 (and looking\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&utm_medium=rss&utm_campaign=the-further-misadventures-of-cliff-booth",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Winners from the ChinaTalk Essay Contest!",
+     "summary": "+ DC meetup tmrw",
+     "url": "https://www.chinatalk.media/p/winners-from-the-chinatalk-essay",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+     "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+     "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "bekov001/dsh-android: Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+     "summary": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+     "url": "https://github.com/bekov001/dsh-android",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "gaborhood/ldsr-portable: LDSR \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
+     "summary": "LDSR \u2014 Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
+     "url": "https://github.com/gaborhood/ldsr-portable",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+     "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+     "url": "https://github.com/mocasus/unprompted",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "SashaMIT/24-7-ai-orchestrator: Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
+     "summary": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
+     "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "sherwinvishesh/clara: Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+     "summary": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+     "url": "https://github.com/sherwinvishesh/clara",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-02T10:59+00:00",
+  "window_start": "2026-12-01T10:59+00:00",
+  "window_end": "2026-12-02T10:59+00:00",
+  "candidate_count": 130,
+  "model": "free (no LLM)"
+ }
+}
