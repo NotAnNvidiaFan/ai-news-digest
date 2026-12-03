@@ -1,0 +1,815 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "The head of Zocdoc is preparing for a world without websites",
+   "summary": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn\u2019t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I\u2019ve\u2026",
+   "why_it_matters": "",
+   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "source": "The Verge AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Workers' share of economic pie has slid to less than 50%",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50745275",
+     "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50744619",
+     "url": "https://github.com/hyscaler/HyScribe",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anatomy of an AI Kill Chain",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50742477",
+     "url": "https://ai-killchain.airwars.org",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50742379",
+     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50740889",
+     "url": "https://github.com/dellarb/registreasy",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Agent harnesses need their eBPF",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50740535",
+     "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Sanders Declares a National Emergency on AI",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50739428",
+     "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Iran threatens to attack AI data centers; US residents send facility addresses",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50738805",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50736464",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50736019",
+     "url": "https://therightsmonster.org/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Laravel Rust",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50735847",
+     "url": "https://github.com/laravel/rust-framework",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "A counterexample to the invariant subspace problem [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50734752",
+     "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Should kids today learn programming or jump to directing agents",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50734479",
+     "url": "https://news.ycombinator.com/item?id=50734479",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Truss: A programming language optimized for agent-written software",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733838",
+     "url": "https://github.com/finiteloop/truss",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Zig gets improved float parser/formatter",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733624",
+     "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733552",
+     "url": "https://8e9f.github.io/amber_eye/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733442",
+     "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI adoption is an org design problem",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733215",
+     "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Laravel Go",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50733083",
+     "url": "https://github.com/laravel/go",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The end of freelance web development",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50732864",
+     "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Gemini 4 Live and Gemini 4 Live Translate",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50732125",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "We moved 1.7 TB off pgvector to our own Rust search engine",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50731995",
+     "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50731275",
+     "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "SubQSavant: 4M Context Window LLM",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50731233",
+     "url": "https://subq.ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI 'prepping' for the medium term",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50730923",
+     "url": "https://anil.recoil.org/notes/ai-prepping",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Warpspec \u2013 TLA+ model checking on a GPU, 4,600\u00d7 faster than TLC",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50730725",
+     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Pryzmera \u2013 Fast PDF viewer fully rendering on the GPU",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50730306",
+     "url": "https://pryzmera.com/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "The head of Zocdoc is preparing for a world without websites",
+     "summary": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn\u2019t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I\u2019ve\u2026",
+     "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+     "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+     "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Rethinking governance for AI at scale",
+     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect\u2026",
+     "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Building for two complementary modes of AI work",
+     "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance\u2026",
+     "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+     "summary": "Gentlr promises a \u201czero rupture\u201d breakup with the help of an AI replica. It\u2019s a fake startup promoting a horror film\u2014but the future it imagines is already here.",
+     "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Introducing Mistral Crash Dynamics.",
+     "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "source": "Mistral AI"
+    },
+    {
+     "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government \u200cguidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "The Jensen Huang Scandal Has Only Gotten Worse",
+     "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia\u2019s alleged entanglements.",
+     "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+     "summary": "",
+     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+     "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country\u2019s level of emissions by 2030.",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+     "summary": "In just one year, the U.S. Department of Energy (DOE)\u2019s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Dar\u00edo Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance\u2026",
+     "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+     "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "The demand for frontier intelligence",
+     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+     "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+     "url": "https://openai.com/business/customer-stories/leave-a-nest",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Don\u2019t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+     "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today\u2019s most advanced models",
+     "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+     "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+     "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live\u2026",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+     "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+     "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+     "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Popular Deepfake \u2018Nudify\u2019 Apps Are Still Available in Europe Despite Ban",
+     "summary": "Despite a new prohibition, apps that remove people\u2019s clothing using AI are still readily available from within the EU.",
+     "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "The Proof That Shook Mathematics",
+     "summary": "On 20 November, Anthropic mathematician Levent Alp\u00f6ge announced that he and Anthropic AI Claude had proven the Riemann hypothesis: one of the most important open problems in mathematics. What followed was a mad rush to post a competing entirely human-written proof, and a coffee- and compute-fueled\u2026",
+     "url": "https://spectrum.ieee.org/riemann-ai-proof",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+     "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI\u2026",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+     "summary": "",
+     "url": "https://huggingface.co/blog/allenai/molmoweb2",
+     "source": "Hugging Face Blog"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done. Muddling through, for now. (Which is good)",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3qnyvlccs26"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "CEO of Cloudflare. The rumored big cryptoanalysis AI breakthrough seems to be a real thing. Crazy times.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ql7ztn2k2p"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "Today's video is a demo of Datasette Charts - charts.datasette.io - the new charting plugin for Datasette which suggests charts automatically based on the shape of your data www.youtube.com/watch?v=gRBV...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n3pzci2ri22t"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "The cryptography rumors?",
+     "summary": "Here is one version, here is another version. And another view. Proceed with caution, and do note that many accounts of what is going on may be exaggerated. But you should be monitoring this issue closely. You will note that Bitcoin was down about 12 percent not too long ago. The post The\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+     "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+     "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "If US AI slows down, what happens to Chinese AI?",
+     "summary": "Maybe the \u201cbut China\u201d dilemma isn\u2019t such a dilemma",
+     "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "Podcast with Shruti Rajagopalan",
+     "summary": "With the excellent Ashlee Vance, find it here. I\u2019m quite convinced that Shruti Rajagopalan has changed the course of India. In recent years, she\u2019s been dishing out no-strings-attached grants to youngsters across the country. Many of them have gone on to start some of India\u2019s most interesting\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Solve for the (Haitian) equilibrium?",
+     "summary": "The force of some 2,500 Salvadorans, as many as the GSF, is presenting a challenge to the volatile mix of Haitian police and soldiers, international troops, private security contractors and vigilantes trying to beat back the gangs that are destabilizing this Caribbean nation\u2026 \u201cHaiti now has five\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Emergent Ventures, 61st cohort",
+     "summary": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia. Zubin Jain, Singapore, new magazine about Singapore. Aarav Chouhan, 17, North\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+     "summary": "December 2, 2026 \u2014 Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+     "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Quoting Matthew Prince",
+     "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. \u2014 Matthew Prince , Cloudflare CEO, on the\u2026",
+     "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+     "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement,\u2026",
+     "url": "https://arxiv.org/abs/2612.02471",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "A possible path towards intelligence",
+     "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase\u2026",
+     "url": "https://arxiv.org/abs/2612.02533",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Language models as blind estimators of real-world health data",
+     "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and\u2026",
+     "url": "https://arxiv.org/abs/2612.02538",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+     "summary": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never\u2026",
+     "url": "https://arxiv.org/abs/2612.02543",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Multimodal AI Detection In Two Words",
+     "summary": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully\u2026",
+     "url": "https://arxiv.org/abs/2612.02621",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Detecting Abliteration as a Projection of the Base Weights",
+     "summary": "arXiv:2612.02704v1 Announce Type: new Abstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus,\u2026",
+     "url": "https://arxiv.org/abs/2612.02704",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Language as a First-Class Citizen in Multimodal Representation Learning",
+     "summary": "arXiv:2612.02712v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal\u2026",
+     "url": "https://arxiv.org/abs/2612.02712",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+     "summary": "arXiv:2612.02720v1 Announce Type: new Abstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information\u2026",
+     "url": "https://arxiv.org/abs/2612.02720",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+     "summary": "arXiv:2612.02741v1 Announce Type: new Abstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose\u2026",
+     "url": "https://arxiv.org/abs/2612.02741",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+     "summary": "arXiv:2612.02743v1 Announce Type: new Abstract: Future fusion systems depend on complementary diagnostics, yet missing measurements can disrupt plasma-state inference. Reconstructing absent waveforms does not establish whether the physical information needed to interpret plasma dynamics is\u2026",
+     "url": "https://arxiv.org/abs/2612.02743",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+     "summary": "arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about\u2026",
+     "url": "https://arxiv.org/abs/2612.02758",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+     "summary": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and\u2026",
+     "url": "https://arxiv.org/abs/2612.02770",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
+     "summary": "arXiv:2612.02810v1 Announce Type: new Abstract: This work presents Track-It, an open source toolkit for building high-quality multimodal datasets for Human Activity Recognition (HAR). Unlike prior work, which mostly releases only the collected dataset or a lightweight pre-processing script, the\u2026",
+     "url": "https://arxiv.org/abs/2612.02810",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Too Many Digits? A Test of False Precision in Language-Model Calculations",
+     "summary": "arXiv:2612.02818v1 Announce Type: new Abstract: A calculation can be numerically correct and still report more digits than its measured inputs justify. We tested this false precision on 180 calculations from six task families. Three language models answered each task under a neutral prompt, a\u2026",
+     "url": "https://arxiv.org/abs/2612.02818",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+     "summary": "arXiv:2612.02822v1 Announce Type: new Abstract: Open-weight chat models are increasingly post-trained on prompts collected from real users, with responses regenerated by a public teacher model and the prompt tokens masked out of the training loss. Those who contributed the prompts may want to\u2026",
+     "url": "https://arxiv.org/abs/2612.02822",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+     "summary": "arXiv:2612.02844v1 Announce Type: new Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do\u2026",
+     "url": "https://arxiv.org/abs/2612.02844",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+     "summary": "arXiv:2612.02850v1 Announce Type: new Abstract: We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B\u2026",
+     "url": "https://arxiv.org/abs/2612.02850",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+     "summary": "arXiv:2612.02851v1 Announce Type: new Abstract: LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a\u2026",
+     "url": "https://arxiv.org/abs/2612.02851",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier",
+     "summary": "arXiv:2612.02860v1 Announce Type: new Abstract: As scientific knowledge accumulates, each new generation may face more to learn before it can contribute. AI offers a form of external cognitive support that could change how learners acquire and use that knowledge. We propose that structured AI\u2026",
+     "url": "https://arxiv.org/abs/2612.02860",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B",
+     "summary": "arXiv:2612.02900v1 Announce Type: new Abstract: We study how two weight-free depth edits, repeating a block of layers and removing a block of layers, affect three Polish language models of the Bielik family: Bielik-4.5B, Bielik-Minitron-7B and Bielik-11B. Every block of one to four consecutive\u2026",
+     "url": "https://arxiv.org/abs/2612.02900",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Dissociating word retrieval from semantic control in lesioned language models",
+     "summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these\u2026",
+     "url": "https://arxiv.org/abs/2612.02466",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+     "summary": "arXiv:2612.02673v1 Announce Type: new Abstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-based rewriting often produces similar local variants, restricting the search space available to the\u2026",
+     "url": "https://arxiv.org/abs/2612.02673",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+     "summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is\u2026",
+     "url": "https://arxiv.org/abs/2612.02814",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+     "summary": "arXiv:2612.02821v1 Announce Type: new Abstract: Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult.\u2026",
+     "url": "https://arxiv.org/abs/2612.02821",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
+     "summary": "arXiv:2612.02824v1 Announce Type: new Abstract: Computational text analysis requires linguistic measurement instruments whose validity, interpretability, and cross-linguistic comparability can be systematically assessed. Coh-Metrix provides a theoretically grounded set of indices spanning multiple\u2026",
+     "url": "https://arxiv.org/abs/2612.02824",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
+     "summary": "arXiv:2612.02832v1 Announce Type: new Abstract: Lexical hate speech detection requires identifying offensive target terms and combining complementary semantic signals, such as dictionary and LLM-generated definitions, to assess contextual toxicity. Existing methods, however, depend on manually\u2026",
+     "url": "https://arxiv.org/abs/2612.02832",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+     "summary": "arXiv:2612.02865v1 Announce Type: new Abstract: Safety-aligned large language models (LLMs) are thought to share a universal refusal direction across languages, but its robustness to multilingual blending attacks remains unclear. These attacks mix several languages token by token, potentially\u2026",
+     "url": "https://arxiv.org/abs/2612.02865",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+     "summary": "arXiv:2612.02867v1 Announce Type: new Abstract: We show that a brief activation intervention at one transformer layer can induce sustained reasoning behavior in Qwen3 models configured for non-thinking generation. Jacobian steering fits the hidden-state difference between thinking and non-thinking\u2026",
+     "url": "https://arxiv.org/abs/2612.02867",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+     "summary": "arXiv:2612.02922v1 Announce Type: new Abstract: Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and consistency. Previous work in Question Answering and factual text generation has leveraged knowledge\u2026",
+     "url": "https://arxiv.org/abs/2612.02922",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement",
+     "summary": "arXiv:2612.02935v1 Announce Type: new Abstract: Annotator disagreement is usually treated as noise, even though its recurrence can signal defects in the annotation taxonomy itself. Finding and repairing such defects is labor-intensive, because each revision cycle traditionally requires a new round\u2026",
+     "url": "https://arxiv.org/abs/2612.02935",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "PreLat: Prefill States as Latent Messages Between Model Families",
+     "summary": "arXiv:2612.02983v1 Announce Type: new Abstract: Language models in multi-model systems usually exchange text, which any model can read but which must be decoded token by token. Latent channels avoid decoding, yet existing cross-family designs are typically trained per model pair, modify receiver\u2026",
+     "url": "https://arxiv.org/abs/2612.02983",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "DLA: Decomposed Latent Attention for Looped Language Models",
+     "summary": "arXiv:2612.02990v1 Announce Type: new Abstract: Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention\u2026",
+     "url": "https://arxiv.org/abs/2612.02990",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
+     "summary": "arXiv:2612.02997v1 Announce Type: new Abstract: In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps and compound until the reasoning fails. An important question for reliable reasoning is how to use past corrections to recognize steps\u2026",
+     "url": "https://arxiv.org/abs/2612.02997",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+     "summary": "arXiv:2612.03002v1 Announce Type: new Abstract: Large language models often hallucinate, producing fluent yet incorrect answers rather than acknowledging uncertainty. A large body of prior work mitigates this problem by improving model capability and factual grounding, incorporating external\u2026",
+     "url": "https://arxiv.org/abs/2612.03002",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Distilling Language Knowledge Across Generative Processes",
+     "summary": "arXiv:2612.03006v1 Announce Type: new Abstract: Diffusion language models enable parallel text generation. Prior work has shown that distillation from pretrained autoregressive (AR) models offers a promising route to acquiring strong language capabilities. However, the causal-prefix supervision\u2026",
+     "url": "https://arxiv.org/abs/2612.03006",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+     "summary": "arXiv:2612.03091v1 Announce Type: new Abstract: Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributions of teacher model and student model. However, output matching alone does not explicitly characterize the internal computations\u2026",
+     "url": "https://arxiv.org/abs/2612.03091",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions",
+     "summary": "arXiv:2612.03171v1 Announce Type: new Abstract: While humans frequently use non-linguistic visual marks such as simple sketches in collaborative work, interpreting these marks remains a crucial challenge for Vision-Language Models (VLMs). To systematically evaluate this capability, we focus on the\u2026",
+     "url": "https://arxiv.org/abs/2612.03171",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Paired Evaluation of Reader- and Question-Level Response Information for Eye-Tracking-Based Reading-Comprehension Prediction",
+     "summary": "arXiv:2612.03188v1 Announce Type: new Abstract: Evaluation protocols for eye-tracking-based reading-comprehension prediction differ in which readers and texts are heldout.They also differ in whether training contains correctness labels from other responses by the same reader or to the same\u2026",
+     "url": "https://arxiv.org/abs/2612.03188",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+     "summary": "arXiv:2612.03227v1 Announce Type: new Abstract: Value benchmarks measure outputs but rarely connect them to pretraining evidence. We introduce VALIGN, a framework that estimates question-conditioned corpus stance through full-corpus lexical counting, reservoir sampling, stance judgment, and\u2026",
+     "url": "https://arxiv.org/abs/2612.03227",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "SHEMA: Learning to Listen with Temporal-Depth Prefixes for Frozen SpeechLLMs",
+     "summary": "arXiv:2612.03229v1 Announce Type: new Abstract: Existing SpeechLLM adaptation methods primarily focus on improving language model reasoning, while largely overlooking how incoming speech is represented during streaming. We propose SHEMA, a listening-centric framework that steers intermediate\u2026",
+     "url": "https://arxiv.org/abs/2612.03229",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Bipartite Edge Recovery in Formalized Mathematics",
+     "summary": "arXiv:2612.02458v1 Announce Type: new Abstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem\u2026",
+     "url": "https://arxiv.org/abs/2612.02458",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+     "summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities ||^2 over\u2026",
+     "url": "https://arxiv.org/abs/2612.02459",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Linked flows - accelerating flow matching using instantaneous transformations",
+     "summary": "arXiv:2612.02460v1 Announce Type: new Abstract: Flow matching boasts many advantages over traditional normalizing flows, but still requires expensive evaluations of differential equations for sample generation. We propose a novel framework called linked flow, which after an initial pre-training\u2026",
+     "url": "https://arxiv.org/abs/2612.02460",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+     "summary": "arXiv:2612.02461v1 Announce Type: new Abstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, this\u2026",
+     "url": "https://arxiv.org/abs/2612.02461",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+     "summary": "arXiv:2612.02462v1 Announce Type: new Abstract: We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs. Conventional symplectic neural networks, such as G-SympNet, preserve symplecticity by composing maps that alternately update\u2026",
+     "url": "https://arxiv.org/abs/2612.02462",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation",
+     "summary": "arXiv:2612.02463v1 Announce Type: new Abstract: Probabilistic traffic imputation requires modeling temporal and cross-sensor dependencies under incomplete observations. Contiguous sensor outages reduce local context and complicate the construction of informative conditions for diffusion models. We\u2026",
+     "url": "https://arxiv.org/abs/2612.02463",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+     "summary": "arXiv:2612.02464v1 Announce Type: new Abstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire. A conventional approach in this setting is to apply dimensionality reduction\u2026",
+     "url": "https://arxiv.org/abs/2612.02464",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
+     "summary": "arXiv:2612.02465v1 Announce Type: new Abstract: Large AI models are drastically reshaping human lives, but their surging inference demand is rapidly straining the existing ground-centric network-cloud infrastructure. Meanwhile, satellite systems are evolving from communication relays into\u2026",
+     "url": "https://arxiv.org/abs/2612.02465",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
+     "summary": "arXiv:2612.02472v1 Announce Type: new Abstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipment and introduce diagnostic delays, there is an urgent need for a deployable machine learning\u2026",
+     "url": "https://arxiv.org/abs/2612.02472",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "\ud83d\udd2c Why LLMs May Get the Scientific Method Before They Get Biology \u2014 Sri Kosuri, Octant",
+     "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+     "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Datasette Charts: Datasette Advent Day 2",
+     "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts,\u2026",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "PrivateInverter/ComfyUI: Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+     "summary": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+     "url": "https://github.com/PrivateInverter/ComfyUI",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "datasette 1.0a47",
+     "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the\u2026",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+     "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+     "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+     "source": "Interconnects"
+    },
+    {
+     "headline": "AI will help fix some of the problems with the internet",
+     "summary": "We could say the utility of accessing information on an interface like Twitter outweighed the costs. However, the costs are going through the attention trenches and seeing productive debate warped or mutated by different incentive structures that are inherent to the attention economy. On net, it\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+     "url": "https://github.com/wrong-nebula/forma",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Wednesday assorted links",
+     "summary": "1. Tracker of AI-enabled science? 2. \u201cI\u2019m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can\u2019t use the AI to figure out how to have meaning Why can\u2019t we just ask the AI what changes to make?\u201d 3. Tribute to Roger Noll. [\u2026] The post Wednesday\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "NandhaKishorM/sthiti: A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+     "summary": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+     "url": "https://github.com/NandhaKishorM/sthiti",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "matheusmongarde/zapflow: \ud83e\udd16 Seu WhatsApp virou CRM. Gr\u00e1tis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+     "summary": "\ud83e\udd16 Seu WhatsApp virou CRM. Gr\u00e1tis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+     "url": "https://github.com/matheusmongarde/zapflow",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "QuantGeekDev/awesome-ai-archviz: A curated list of open-source and source-available AI tools for architectural visualization: photo \u2192 plan \u2192 3D \u2192 render \u2192 walkthrough.",
+     "summary": "A curated list of open-source and source-available AI tools for architectural visualization: photo \u2192 plan \u2192 3D \u2192 render \u2192 walkthrough.",
+     "url": "https://github.com/QuantGeekDev/awesome-ai-archviz",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "criptogus/juridico-open: Legisla\u00e7\u00e3o brasileira versionada e skills abertas para agentes e bots jur\u00eddicos com fontes verific\u00e1veis",
+     "summary": "Legisla\u00e7\u00e3o brasileira versionada e skills abertas para agentes e bots jur\u00eddicos com fontes verific\u00e1veis",
+     "url": "https://github.com/criptogus/juridico-open",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "zellige-ai/basinkv: Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+     "summary": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+     "url": "https://github.com/zellige-ai/basinkv",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "reeves403/uncensored-fp8: Uncensored, Uncensored Windows x64 Portable, Uncensored Local AI WebUI FP8 CUDA Download, Uncensored Fp8",
+     "summary": "Uncensored, Uncensored Windows x64 Portable, Uncensored Local AI WebUI FP8 CUDA Download, Uncensored Fp8",
+     "url": "https://github.com/reeves403/uncensored-fp8",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "capture0x/redwitness: AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence,\u2026",
+     "summary": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+     "url": "https://github.com/capture0x/redwitness",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "dualverse-ai/pocketrl: Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+     "summary": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+     "url": "https://github.com/dualverse-ai/pocketrl",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-03T15:09+00:00",
+  "window_start": "2026-12-02T15:09+00:00",
+  "window_end": "2026-12-03T15:09+00:00",
+  "candidate_count": 130,
+  "model": "free (no LLM)"
+ }
+}
