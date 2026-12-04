@@ -1,0 +1,237 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "summary": "Co-founder\u2019s lawsuit accuses Foundation\u2019s CEO of being a \u201cserial fraudster.\u201d",
+   "why_it_matters": "",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "source": "Ars Technica AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "C64 3D first person game written in assembly by an LLM",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50765708",
+     "url": "https://github.com/needlestack/lest-c64",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Open Source Volumetric Capture",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50764457",
+     "url": "https://ritmps.github.io/chumps/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Victory Conditions",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50763235",
+     "url": "https://cottageindustry.ai/p/victory-conditions",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The spectrum between coding and vibe coding",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50763084",
+     "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50762625",
+     "url": "https://github.com/weavon/weavon",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50762585",
+     "url": "https://an.dywa.ng/ecc.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50760520",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: What non-AI products are you working on?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50760079",
+     "url": "https://news.ycombinator.com/item?id=50760079",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Got PQC?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50759568",
+     "url": "https://www.gotpqc.com",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "summary": "Co-founder\u2019s lawsuit accuses Foundation\u2019s CEO of being a \u201cserial fraudster.\u201d",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Ars Live: How to make sure AI benefits society",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+     "summary": "Meta Long Memory Search Modeling is Meta\u2019s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large\u2026",
+     "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+     "source": "Meta Engineering"
+    },
+    {
+     "headline": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day\u2026",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Expanding AI access for California\u2019s public servants",
+     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Ash: a leading Physical AI model built for the edge",
+     "summary": "",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "Anthropic\u2019s Claude Still Falls For Old Jailbreak Exploits",
+     "summary": "Last month, I was watching news of Anthropic\u2019s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in\u2026",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+     "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed\u2026",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "The biggest obstacle to runaway AI is paying for compute",
+     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the\u2026",
+     "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don\u2019t have much holiday cheer left.",
+     "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they\u2019re easily digestible for humans.",
+     "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Pretty wow: I asked Fable 5.2 \"I want an epic that takes humanity through all of deep time, from our origins to the end of the universe, with entropy as a theme. Include feats of cosmic engineering, everything should draw from academic papers. Only use code, no image generators.\"",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3ujdzpxdc2d"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+     "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+     "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "November sponsors-only newsletter",
+     "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing\u2026",
+     "url": "https://simonwillison.net/2026/Dec/4/november/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+     "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+     "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Friday assorted links",
+     "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo\u2019s David\u2019s penis. 3. Things Done Well \u2014 Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "2026.49: Agent Questions",
+     "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+     "url": "https://stratechery.com/2026/agent-questions/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "High-skilled immigration and wages",
+     "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers\u2019 wages to fall. We have written\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI\u2026",
+     "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "My AGI safety research: 2026 review, \u201927 plans",
+     "summary": "Previous: 2025 , 2024 , 2022 \u201cOur greatest fear should not be of failure, but of succeeding at something that doesn't really matter.\u201d \u2013 attributed to DL Moody JASON: \u201cWe can get mythical animals? Maybe I\u2019ll get a [robustly positive AI x-risk intervention].\u201d ELEANOR: \u201c[Robustly positive AI x-risk\u2026",
+     "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+     "source": "Alignment Forum"
+    },
+    {
+     "headline": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+     "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+     "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+     "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "Why the US May Never Feel Comfortable Pacing",
+     "summary": "The \u201cBut China\u201d Bundle, and why no lead will feel large enough",
+     "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable",
+     "source": "ChinaTalk"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-04T21:00+00:00",
+  "window_start": "2026-12-04T09:45+00:00",
+  "window_end": "2026-12-04T21:00+00:00",
+  "candidate_count": 34,
+  "model": "free (no LLM)"
+ }
+}
