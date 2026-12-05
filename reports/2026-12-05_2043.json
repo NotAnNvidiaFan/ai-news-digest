@@ -1,0 +1,202 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "why_it_matters": "",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50775498",
+     "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Mistral Vibe: The coding agent for chonky codebases",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50774578",
+     "url": "https://mistral.ai/products/vibe/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50774533",
+     "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI data centers are paying up to 20x more than homebuilders for land",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50774430",
+     "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773867",
+     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773852",
+     "url": "https://news.ycombinator.com/item?id=50773852",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claude refuses to share information on Dario Amodei's wife",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773686",
+     "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "A growing number of heists target cargoes of kit for data centres",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773480",
+     "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Why not rewrite ESLint in Rust?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773224",
+     "url": "https://github.com/eslint/eslint/discussions/21626",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI mcpfs: MCP Filesystem Tools",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50773105",
+     "url": "https://github.com/openai/mcpfs",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50772977",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50772972",
+     "url": "https://github.com/microtun/microtun-boot",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Drop the FFN \u2013 A Column Attention Transformer for TinyStories",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50772813",
+     "url": "https://github.com/jiaminres/drop-the-ffn",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50772060",
+     "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Jensen Huang does not recall",
+     "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "summary": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on\u2026",
+     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you\u2019d be forgiven for freaking out about rumors that encryption is broken (it\u2019s not).",
+     "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI Blog"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "There were two separate AI discoveries announced this week, the lattice one that was overhyped & \"weaknesses in some of the cryptography that protects the internet\" that caused the US government announcement The recommendation is to move migration to post-quantum cryptography in months, not years",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wviv6m6c2d"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Quoting Joint statement from OpenAI and Anthropic",
+     "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum\u2026",
+     "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Saturday assorted links",
+     "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh\u2019s regulatory proposal: \u201cAnthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\u201d 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker\u2026regional thinker!). 5. Assay, a monthly\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Charter city for St. Nevis?",
+     "summary": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island of Nevis has published a bill that would allow a court in \u201cDestiny\u201d, the project\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "nazribenla/jastxmarket: JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the\u2026",
+     "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+     "url": "https://github.com/nazribenla/jastxmarket",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "ArjunKheni/autonomous-software-agency: Three strikes and you're fired: the AI software agency that holds every agent accountable. 749 specialists, 2,071 self-tested skills, 132 security rules, 15 AI\u2026",
+     "summary": "Three strikes and you're fired: the AI software agency that holds every agent accountable. 749 specialists, 2,071 self-tested skills, 132 security rules, 15 AI tools, free-AI failover, live dashboard and desktop app. Ships a secure project daily. Zero keys in the repo.",
+     "url": "https://github.com/ArjunKheni/autonomous-software-agency",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-05T20:43+00:00",
+  "window_start": "2026-12-05T08:05+00:00",
+  "window_end": "2026-12-05T20:43+00:00",
+  "candidate_count": 28,
+  "model": "free (no LLM)"
+ }
+}
