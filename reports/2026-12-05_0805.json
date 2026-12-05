@@ -1,0 +1,171 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Quoting Lawrence Lessig",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written\u2026",
+   "why_it_matters": "",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "source": "Simon Willison"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "What broke when I enabled PQC for Git and SSH",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50770294",
+     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "UBS: 3,302 billionaires now hold almost $20T wealth",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50770069",
+     "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50769342",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The Woman Who \"Debunked\" the Claude-Alp\u00f6ge Riemann Proof",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50769329",
+     "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50769076",
+     "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50769052",
+     "url": "https://andonlabs.com/evals/mmm-bench",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50767789",
+     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Post-Quantum GitHub SSH",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50767154",
+     "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I just heard from a reliable source that ECC P-256 was broken",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50767100",
+     "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "\"You run it locally on some computer that's always on and connected to the internet. It's designed to connect to from all your devices over something like Tailscale.\" I'm very optimistic about this pattern of personal software",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n3vch2cafc27"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Quoting Lawrence Lessig",
+     "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written\u2026",
+     "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Microinsurance sales from Kalshi?",
+     "summary": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market\u2019s director of business development, calls the offering \u201calmost a form of microinsurance\u201d. He says about 500 businesses have used Kalshi to protect themselves against risks\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+     "summary": "December 4, 2026 \u2014 Is this loss?",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Talk Python: Hello Python 3.15, now we can use 3.11",
+     "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty\u2026",
+     "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+     "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also\u2026",
+     "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "palash-alt/youtube-ai-video-editing-system: Shape raw footage into polished stories with an AI-driven visual workflow",
+     "summary": "Shape raw footage into polished stories with an AI-driven visual workflow",
+     "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "wahidmukhtar76/stable-diffusion-guide: Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
+     "summary": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
+     "url": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Dayaalamfarab1/open-higgsfield-ai-generator: Open Higgsfield AI Generator: Unified AI Image and Video Creation",
+     "summary": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
+     "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "ammarkassabli/ai-site-cloner: AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+     "summary": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+     "url": "https://github.com/ammarkassabli/ai-site-cloner",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-05T08:05+00:00",
+  "window_start": "2026-12-04T21:00+00:00",
+  "window_end": "2026-12-05T08:05+00:00",
+  "candidate_count": 23,
+  "model": "free (no LLM)"
+ }
+}
