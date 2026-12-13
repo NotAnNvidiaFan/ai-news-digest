@@ -1,0 +1,331 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike\u2026",
+   "why_it_matters": "",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Algebraic Independence of Odd Zeta Values [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50870425",
+     "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "BMDS \u2013 Bare Metal Do Stuff",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50870327",
+     "url": "https://github.com/jthwho/bmds",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50870210",
+     "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50869920",
+     "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50869673",
+     "url": "https://100toolkit.com/blog/uvb-76/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claude Ultra Plan now only 10x Pro",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50869666",
+     "url": "https://claude.com/pricing",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI reportedly sees major revenue slowdown",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50869544",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50869295",
+     "url": "https://github.com/Pauli1Go/a12z-linux",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50868786",
+     "url": "https://github.com/ch-bas/rocketbox-threejs",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50868134",
+     "url": "https://github.com/tuct/alpstuga-esphome",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Fi.net is a P2P messenger of new gen",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50868034",
+     "url": "https://github.com/ficecompany/finet",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The abc conjecture [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50867875",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Hacker News Power Tools",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50867755",
+     "url": "https://veeragoni.github.io/hackernews-powertools/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50867196",
+     "url": "https://github.com/McFredward/TableTop-Beamer",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50866006",
+     "url": "https://github.com/dadanobel/ptolemy",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Offidia \u2013 Offline Notion alternative in a single HTML file",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50865776",
+     "url": "https://github.com/cr545l/offidia",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50865651",
+     "url": "https://github.com/Azzurriii/egron",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: No Slop UI",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50865101",
+     "url": "https://no-slop-ui.dev/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Building a peer to peer \"internet\"",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50864434",
+     "url": "https://github.com/plainprince/pwb",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "One-shot fifteen minute game creation as an AI benchmark",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50864361",
+     "url": "https://news.ycombinator.com/item?id=50864361",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Is AI killing Advent of Code? It's half the size it used to be",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50863489",
+     "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Turning an old iPad into an always-on wall dashboard",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50863119",
+     "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Search smuggling: AI rigs its research to prove its point",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50863065",
+     "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Google may have paused its work with data labeling startup Mercor",
+     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Researchers derailed AI cyberattacks with video games",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI reportedly sees major revenue slowdown",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI\u2019s new water and power numbers are missing the big picture",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or\u2026",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+     "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the\u2026",
+     "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+     "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she\u2019s thinking about this moment of hacks, outages, and fear.",
+     "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+     "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "WhatsApp Is Launching a Scam Alert Tool. Here\u2019s How It Works",
+     "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+     "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later. I gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender, and do a walkthrough A very large improvement",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I\u2019m surprised we don\u2019t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers using it & discovering valuable new approaches to work.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ban on open models today ensures more harm from open and closed models later. Don\u2019t get lured into the mental trap.",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "I used the prompt \"Make the most AI-slop video you possibly can\" against Astra 6.3 Ultra in a fresh session in ChatGPT iOS \"Work\" mode and got this abomination",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to wind down.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike\u2026",
+     "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "datasette-auth-atproto 0.1",
+     "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of\u2026",
+     "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Glumlot is really pretty good",
+     "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION .",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Saturday assorted links",
+     "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+     "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming\u2026",
+     "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+     "source": "Alignment Forum"
+    },
+    {
+     "headline": "How US and Chinese LLMs Build on Each Other",
+     "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+     "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+     "source": "Ahead of AI"
+    },
+    {
+     "headline": "The internal OpenAI model has studied economics",
+     "summary": "New alignment blog post on update-aware reasoning! We\u2019ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: \u2013 The model stumbled across a git commit it\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Are multi-agent systems excessively bureaucratic?",
+     "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we\u2019re seeing a range of collective failures that look similar to well-studied governance problems in \u201cmulti-human\u201d systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well,\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3\u2026",
+     "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "51bodila/jailbreak-ai: Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+     "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+     "url": "https://github.com/51bodila/jailbreak-ai",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "ThinkOffApp/tensorfold-android: Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+     "summary": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+     "url": "https://github.com/ThinkOffApp/tensorfold-android",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "mirabase/mirabase: Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+     "summary": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+     "url": "https://github.com/mirabase/mirabase",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-13T04:42+00:00",
+  "window_start": "2026-12-12T05:58+00:00",
+  "window_end": "2026-12-13T04:42+00:00",
+  "candidate_count": 49,
+  "model": "free (no LLM)"
+ }
+}
