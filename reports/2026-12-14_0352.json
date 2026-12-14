@@ -1,0 +1,253 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Young viewers are losing interest in AI-made content",
+   "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50883914",
+   "why_it_matters": "",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "source": "Hacker News"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Young viewers are losing interest in AI-made content",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50883914",
+     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "MIT CADR Lisp Machine Emulator in the Browser",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50883325",
+     "url": "https://stass.github.io/webcadr/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50882876",
+     "url": "https://vurt.org/articles/leaving-canonical/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Kaiser nurses set to strike over AI",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50882583",
+     "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Native macOS on OnePlus Pad 2 Pro",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50881180",
+     "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI is writing the equivalent of the public internet every 15 days",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50879862",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50879674",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50876782",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Has anyone written a complex software system with Claude?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50876719",
+     "url": "https://news.ycombinator.com/item?id=50876719",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ace Music V1 Flash: Local open weight text to song",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50874344",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50874099",
+     "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Memory safe C and C++, checked at compile time",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50873078",
+     "url": "https://safe-c-project.github.io/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "RScode: A VSCode Clone in Rust",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50872936",
+     "url": "https://github.com/rokartur/rscode",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
+     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Claude users\u2019 biggest request is AI safety",
+     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+     "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+     "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here",
+     "summary": "Google\u2019s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision\u2014making it easier than ever to pass off synthetic tweaks as the real thing.",
+     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "Today's video covers \"shot-scraper video\" - my CLI tool for creating video demos of web applications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work datasette.io/videos/day-1...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "GPT-6.3 Astra is a beast at video creation and 3D modeling: simonwillison.net/2026/Dec/13/...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI. Not all the ideas are great, but they can inspire yours industrial-atlas.netlify.app",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "Hello this is my dog she is perfect",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4l42fmnrw2q"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "Made a video about a new plugin for Datasette, datasette-auth-atproto, which adds the ability to sign in with Bluesky I'm also now publishing these videos with an illustrated transcript combining the text from the video (thanks, MacWhisper) with frames from the video datasette.io/videos/day-1...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+     "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a\u2026",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.\u2026",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Dealing with robots and existential risk (from the comments)",
+     "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g.\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Sunday assorted links",
+     "summary": "1. Casey Handmer takes a look at Alzheimer\u2019s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite liked that show, and surely it is on the verge of becoming more [\u2026] The post\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Questions that are increasingly asked",
+     "summary": "If misalignment is AI safety\u2019s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it\u2019s not to\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "The Maginot Trap of Nuclear AI",
+     "summary": "How fixating on AI x nuclear catastrophe hides a more human danger",
+     "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "What I\u2019ve been reading",
+     "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone\u2019s cup of tea, but this book is excellent, and will be addended to the \u201cbest of\u201d list from this year. She is best known for her fiction, but this is a sign her career may [\u2026] The post What\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "priyankavergadia/fde-cookbook: How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach\u2026",
+     "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+     "url": "https://github.com/priyankavergadia/fde-cookbook",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project\u2026",
+     "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+     "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+     "url": "https://github.com/future-agi/omega",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "HyunSeob/droidpod: Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
+     "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server \u2014 one APK, no PC, no root.",
+     "url": "https://github.com/HyunSeob/droidpod",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Generated-Computers/GCPU: The operating system for AI agents, running entirely inside the GPU.",
+     "summary": "The operating system for AI agents, running entirely inside the GPU.",
+     "url": "https://github.com/Generated-Computers/GCPU",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "OwariKunai/ai-clipping-generator: AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
+     "summary": "AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
+     "url": "https://github.com/OwariKunai/ai-clipping-generator",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-14T03:52+00:00",
+  "window_start": "2026-12-13T04:42+00:00",
+  "window_end": "2026-12-14T03:52+00:00",
+  "candidate_count": 36,
+  "model": "free (no LLM)"
+ }
+}
