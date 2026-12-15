@@ -1,0 +1,816 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down",
+   "summary": "With Google\u2019s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area\u2014all while never typing a single prompt.",
+   "why_it_matters": "",
+   "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+   "source": "Wired AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Beal's Conjecture Solved [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50902382",
+     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Brazil's Nubank will provide an MCP server for AI agents",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50899739",
+     "url": "https://nu-mcp.nubank.com.br/?lang=en",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50899093",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50899045",
+     "url": "https://www.recall.ai/blog/ax-app-access",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "360-JEPA: Latent Prediction Is All You Need (2026)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50897868",
+     "url": "https://deepcybo-physai.github.io/360-JEPA/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Google suspends work with AI data labeling startup Mercor",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50897796",
+     "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50897446",
+     "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50897003",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50896804",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I got hacked and now treat local security with more care",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50895210",
+     "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50894685",
+     "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Wait till AI turns its attention to papers in the humanities and social sciences",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50894420",
+     "url": "https://twitter.com/paulg/status/2132515722815316160",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I cut GTA Online loading times by 70% (2021)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50893962",
+     "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Grad \u2013 open-source post-training stack for developers",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50893397",
+     "url": "https://github.com/gradiated/grad",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "3M open-weight models, and what's inside one",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50893372",
+     "url": "https://ngrok.com/blog/open-weight-models",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Gemini Agent",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50893169",
+     "url": "https://gemini.google/overview/agent/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "What I found inside Vectorworks, Archicad and AutoCAD files",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891927",
+     "url": "https://github.com/rodeobuild/rodeo",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "LLM Memory Calculator",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891904",
+     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891739",
+     "url": "https://news.ycombinator.com/item?id=50891739",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anthropic boss says 'we don't know how' AI models work",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891403",
+     "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Algorithmic wage experiments destabilize nursing",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891230",
+     "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Pomar \u2013 Small, fast compiling, system programming language",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50891170",
+     "url": "https://bbodi.github.io/pomarlang/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: How do you deal with AI anxiety?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890747",
+     "url": "https://news.ycombinator.com/item?id=50890747",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890206",
+     "url": "https://github.com/gnawbit/tabretake",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GPUI Kit 1.0",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890140",
+     "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890109",
+     "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890071",
+     "url": "https://github.com/rafaelfranca/rails-formal",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "DeepSeek v4.1 Flash 1214 after an hour of use",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50890044",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Falsehoods programmers believe about fonts (2018)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50889875",
+     "url": "https://github.com/RoelN/Font-Falsehoods",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Wealth Is Transforming Philanthropy",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50889685",
+     "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50889337",
+     "url": "https://github.com/skillland-io/skill-validator",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "DeepSeek-v4.1-Flash-1214",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50889013",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888828",
+     "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Opus 5.5 tops ReverseBench. Citing memorized answers to benchmarks",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888823",
+     "url": "https://github.com/nagisanzenin/ReverseBench",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI Is Not Intelligent",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888819",
+     "url": "https://firstthings.com/ai-is-not-intelligent/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Clackety \u2013 Mechanical keyboard sounds for the web",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888820",
+     "url": "https://clackety.hunvreus.workers.dev/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "DeepSeek-v4.1-Flash-1214 weights are out",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888693",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888574",
+     "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ugh, Fine, Let's Talk About AI",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888512",
+     "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50888073",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down",
+     "summary": "With Google\u2019s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area\u2014all while never typing a single prompt.",
+     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+     "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more\u2026",
+     "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "AI taught robots to think. Now they need to learn to move.",
+     "summary": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s own body. To\u2026",
+     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
+     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "summary": "",
+     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
+     "summary": "Perplexity's pivot to enterprise AI is working.",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+     "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Apple\u2019s iOS 27.3 update expands Siri AI",
+     "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg\u2026",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Apple is delaying Siri Recap and Live Rewind",
+     "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and\u2026",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "The AI clone economy",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in\u2026",
+     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Meet Skydive",
+     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+     "url": "https://openai.com/index/meet-skydive",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Is insurance the answer?",
+     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+     "url": "https://openai.com/index/is-insurance-the-answer",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+     "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to\u2026",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Google Takes on Meta\u2019s Muse With Gemini Agent",
+     "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask\u2014marking the end of the traditional chatbot era.",
+     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+     "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool\u2019s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the\u2026",
+     "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+     "source": "Microsoft Research"
+    },
+    {
+     "headline": "What Should Companies Invest in When AI Models Keep Getting Better?",
+     "summary": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real\u2026",
+     "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+     "source": "NVIDIA Blog"
+    },
+    {
+     "headline": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+     "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities \u2014 checking whether implementations meet the privacy requirements they are built against. We\u2019re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them\u2026",
+     "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+     "source": "Meta Engineering"
+    },
+    {
+     "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+     "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Gemini AI is getting a Muse-like agentic makeover",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's\u2026",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "summary": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks.",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+     "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+     "summary": "We\u2019re sharing how we applied the methodology we recently used to migrate Meta\u2019s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In\u2026",
+     "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+     "source": "Meta Engineering"
+    },
+    {
+     "headline": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+     "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh\u2019s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brushstrokes make up\u2026",
+     "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits\u2026",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Stack Overflow\u2019s boss insists it isn\u2019t dying",
+     "summary": "Today, I\u2019m talking with Stack Overflow CEO Prashanth Chandrasekar. It\u2019s Prasanth\u2019s third time on the show, and it\u2019s fair to say our conversations about what Stack Overflow is and who it\u2019s for have been radically different every time. That\u2019s because of AI, of course; agents are now writing an\u2026",
+     "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "AI Agents Are Handling People\u2019s Money\u2014What if They Make Mistakes?",
+     "summary": "During last October\u2019s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial institutions. These measures are a\u2026",
+     "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Preserving human understanding in the age of superintelligence",
+     "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+     "url": "https://openai.com/index/preserving-human-understanding",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+     "summary": "Forbidden Clothes\u2014a far-right clothing brand that also promotes racist and homophobic ideas\u2014posts AI videos making fun of the MAGA faithful. They\u2019re being shared by the right and the left alike.",
+     "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Is Your AI Employee Struggling? Try Saying \u2018I Love You\u2019",
+     "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+     "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "The Jensen Huang Scandal Was Years in the Making\u2014and Couldn\u2019t Have Happened Without Trump",
+     "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China\u2019s illicit chip pipeline and cashed in.",
+     "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Now Astra 6.3's turn: \"Make a game about Imminence. Something very big, very strange is happening....\" Single shot, shows 6.3's strengths (terrific 3D; great coding; good concepts) & quirks (like so many models, it loves bells & echoes; weaker writing/plotting) Play: imminence-game.netlify.app",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4oomuvq722m"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other AI agent at this point.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "New in Datasette: \"extract columns\" - a tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video datasette.io/videos/day-1...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n4o6kpzyts2z"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "Monthly open model roundup on Interconnects. Reflections on: 1. The SAFE AI and TRACE Acts in DC which would heavily impact open models. 2. DeepSeek's new model today & great few months of releases. 3. The other 20-30 most important models in the last month. www.interconnects.ai/p/latest-ope...",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4n3lpspbm2k"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Los Angeles in the late 1980s",
+     "summary": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets.\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] OpenAI\u2019s Skydive makes for 10x-26x faster Realtime Computer Use",
+     "summary": "December 14, 2026 \u2014 What changes when you and the model can use the same Mac at the same time?",
+     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "How does time allocation change during Xmas season?",
+     "summary": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-time-allocation-change-during-xmas-season.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-time-allocation-change-during-xmas-season",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+     "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning\u2026",
+     "url": "https://arxiv.org/abs/2612.19048",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "The Last Mile of Model Safety: Targeted Model Repair",
+     "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without\u2026",
+     "url": "https://arxiv.org/abs/2612.19057",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+     "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can\u2026",
+     "url": "https://arxiv.org/abs/2612.19067",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+     "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation\u2026",
+     "url": "https://arxiv.org/abs/2612.19157",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+     "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from\u2026",
+     "url": "https://arxiv.org/abs/2612.19200",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+     "summary": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and\u2026",
+     "url": "https://arxiv.org/abs/2612.19215",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+     "summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is\u2026",
+     "url": "https://arxiv.org/abs/2612.19228",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+     "summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person\u2026",
+     "url": "https://arxiv.org/abs/2612.19234",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+     "summary": "arXiv:2612.19275v1 Announce Type: new Abstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged\u2026",
+     "url": "https://arxiv.org/abs/2612.19275",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+     "summary": "arXiv:2612.19276v1 Announce Type: new Abstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments,\u2026",
+     "url": "https://arxiv.org/abs/2612.19276",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+     "summary": "arXiv:2612.19277v1 Announce Type: new Abstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses\u2026",
+     "url": "https://arxiv.org/abs/2612.19277",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+     "summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker\u2026",
+     "url": "https://arxiv.org/abs/2612.19294",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+     "summary": "arXiv:2612.19310v1 Announce Type: new Abstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as\u2026",
+     "url": "https://arxiv.org/abs/2612.19310",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Automating Auditing Games of Sandbagging",
+     "summary": "arXiv:2612.19345v1 Announce Type: new Abstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging\u2026",
+     "url": "https://arxiv.org/abs/2612.19345",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+     "summary": "arXiv:2612.19368v1 Announce Type: new Abstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a\u2026",
+     "url": "https://arxiv.org/abs/2612.19368",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+     "summary": "arXiv:2612.19399v1 Announce Type: new Abstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's\u2026",
+     "url": "https://arxiv.org/abs/2612.19399",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+     "summary": "arXiv:2612.19407v1 Announce Type: new Abstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate\u2026",
+     "url": "https://arxiv.org/abs/2612.19407",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+     "summary": "arXiv:2612.19411v1 Announce Type: new Abstract: Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at\u2026",
+     "url": "https://arxiv.org/abs/2612.19411",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+     "summary": "arXiv:2612.19412v1 Announce Type: new Abstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to\u2026",
+     "url": "https://arxiv.org/abs/2612.19412",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+     "summary": "arXiv:2612.19414v1 Announce Type: new Abstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component\u2026",
+     "url": "https://arxiv.org/abs/2612.19414",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+     "summary": "arXiv:2612.19047v1 Announce Type: new Abstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique\u2026",
+     "url": "https://arxiv.org/abs/2612.19047",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "HOJO-ASR Technical Report",
+     "summary": "arXiv:2612.19049v1 Announce Type: new Abstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models\u2026",
+     "url": "https://arxiv.org/abs/2612.19049",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+     "summary": "arXiv:2612.19050v1 Announce Type: new Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a\u2026",
+     "url": "https://arxiv.org/abs/2612.19050",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Source inversion: finding sources through internal language-model representations",
+     "summary": "arXiv:2612.19088v1 Announce Type: new Abstract: When language models are used to predict continuations of a provided prompt, there is no natural mechanism to reference their training data directly in a response. Previous studies found that models are often capable of regenerating text from\u2026",
+     "url": "https://arxiv.org/abs/2612.19088",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+     "summary": "arXiv:2612.19103v1 Announce Type: new Abstract: TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic\u2026",
+     "url": "https://arxiv.org/abs/2612.19103",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+     "summary": "arXiv:2612.19185v1 Announce Type: new Abstract: Existing Indic benchmarks primarily evaluate language understanding and general knowledge, with limited attention to the literature and culture of individual languages. This study evaluated five large language models (LLMs) under closed-book\u2026",
+     "url": "https://arxiv.org/abs/2612.19185",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+     "summary": "arXiv:2612.19281v1 Announce Type: new Abstract: Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of\u2026",
+     "url": "https://arxiv.org/abs/2612.19281",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models",
+     "summary": "arXiv:2612.19300v1 Announce Type: new Abstract: Evaluating language models through their judgments of natural-language statements often assumes that an incorrect answer indicates a failure of semantic competence. Such errors may instead reflect difficulties in recovering facts, recognizing\u2026",
+     "url": "https://arxiv.org/abs/2612.19300",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+     "summary": "arXiv:2612.19303v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short\u2026",
+     "url": "https://arxiv.org/abs/2612.19303",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+     "summary": "arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of\u2026",
+     "url": "https://arxiv.org/abs/2612.19378",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Is there a serious cost-benefit study of recent sports gambling?",
+     "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today. The post Is there a serious cost-benefit study of recent sports gambling?\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several\u2026",
+     "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Quoting Sarah Drasner",
+     "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge\u2026",
+     "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "sqlite-utils 4.4",
+     "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to\u2026",
+     "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Incentives matter",
+     "summary": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it\u2019s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money. Last year [\u2026] The\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Astra 6.3: The System Card",
+     "summary": "OpenAI has dropped yet another upgrade, so it\u2019s time to read another system card.",
+     "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+     "source": "Don't Worry About the Vase"
+    },
+    {
+     "headline": "Monday assorted links",
+     "summary": "1. \u201cI used to eat receipt paper as a kid.\u201d 2. \u201cWhat if an AI or robotic system could autonomously manage the entire process of assisted dying\u2014from assessing informed consent to administering the lethal procedure\u2014without direct physician supervision?\u201d 3. Henry Oliver book recommendations. 4. What\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "A7s-AI/a7s-builder: Wish-driven coding for production-grade products \u2014 Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+     "summary": "Wish-driven coding for production-grade products \u2014 Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+     "url": "https://github.com/A7s-AI/a7s-builder",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+     "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+     "source": "Interconnects"
+    },
+    {
+     "headline": "AI Computers",
+     "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+     "url": "https://stratechery.com/2026/ai-computers/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "Chromatography for Rare Earths",
+     "summary": "Can Manhattan Project tech help the US leapfrog China?",
+     "url": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "blsssdsavip/ai-trading-desk: A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+     "summary": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+     "url": "https://github.com/blsssdsavip/ai-trading-desk",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Carm1ne6/jailbreak-every-ai: One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+     "summary": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+     "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "AgriciDaniel/prompting-master-brain: Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric.\u2026",
+     "summary": "Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric. Obsidian vault + AI agent skills for Claude Code, Codex & Gemini CLI.",
+     "url": "https://github.com/AgriciDaniel/prompting-master-brain",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "springwall/mini-game-video-skill: \u4e3a\u5c0f\u6e38\u620f\u5236\u4f5c\u5b9e\u673a\u5ba3\u4f20\u89c6\u9891\u7684 Skill\uff0c\u9002\u7528\u4e8e Claude Code\u3001Codex\u3001Muse\u3001Google Antigravity\u3002",
+     "summary": "\u4e3a\u5c0f\u6e38\u620f\u5236\u4f5c\u5b9e\u673a\u5ba3\u4f20\u89c6\u9891\u7684 Skill\uff0c\u9002\u7528\u4e8e Claude Code\u3001Codex\u3001Muse\u3001Google Antigravity\u3002",
+     "url": "https://github.com/springwall/mini-game-video-skill",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "hg552/magpie-armor: Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+     "summary": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+     "url": "https://github.com/hg552/magpie-armor",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Sasha-xdd/llm-jailbreak-hub: Probe prompt injection and social engineering, then compare model responses by technique.",
+     "summary": "Probe prompt injection and social engineering, then compare model responses by technique.",
+     "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "blackurd/gemini-jailbreak: A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+     "summary": "A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+     "url": "https://github.com/blackurd/gemini-jailbreak",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-15T10:10+00:00",
+  "window_start": "2026-12-14T10:10+00:00",
+  "window_end": "2026-12-15T10:10+00:00",
+  "candidate_count": 130,
+  "model": "free (no LLM)"
+ }
+}
