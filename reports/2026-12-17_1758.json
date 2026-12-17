@@ -1,0 +1,277 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "summary": "",
+   "why_it_matters": "",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face Blog"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Claude Conjectures",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50938868",
+     "url": "https://www.anthropic.com/conjectures",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50938539",
+     "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "US population sees sharp decline in growth as more leave country than enter",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50938286",
+     "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Mistral 5 Flash and Nano",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50937919",
+     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "USB Lidar",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50937027",
+     "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50936753",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Google disabled my company's billing mail out of the blue",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50936177",
+     "url": "https://news.ycombinator.com/item?id=50936177",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50936130",
+     "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50936068",
+     "url": "https://news.ycombinator.com/item?id=50936068",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "If AI takes all the jobs, what will people do all day?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50935626",
+     "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50934735",
+     "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Do you notice any change in the quality of software around you?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50934336",
+     "url": "https://news.ycombinator.com/item?id=50934336",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50933620",
+     "url": "https://news.ycombinator.com/item?id=50933620",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50933107",
+     "url": "https://news.ycombinator.com/item?id=50933107",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Our buildings have grown uglier",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50932572",
+     "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+     "summary": "",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "source": "Hugging Face Blog"
+    },
+    {
+     "headline": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+     "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Global post-election report",
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+     "url": "https://openai.com/index/global-post-election-report",
+     "source": "OpenAI Blog"
+    },
+    {
+     "headline": "Introducing EmbeddingGemma for Biomedicine",
+     "summary": "EmbeddingGemma for Biomedicine",
+     "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+     "source": "Google AI Blog"
+    },
+    {
+     "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+     "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "source": "Google AI Blog"
+    },
+    {
+     "headline": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+     "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+     "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help",
+     "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+     "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+     "summary": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both\u2026",
+     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+     "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve Wozniak. Nothing came of it. Since then, prominent AI researchers and industry\u2026",
+     "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "What artists taught us about creative tools in 2026",
+     "summary": "Scrolling collage of various artistic works",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+     "source": "Google AI Blog"
+    },
+    {
+     "headline": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+     "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,\u2026",
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Open models had a moment this year: Here's what you need to know about them.",
+     "summary": "Experts explain why open models don\u2019t work quite like open source software.",
+     "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+     "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it\u2014the other says it\u2019s not his problem that people don\u2019t fact-check.",
+     "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+     "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+     "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "These 10 charts show what changed in AI in 2026",
+     "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with\u2026",
+     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+     "source": "MIT Tech Review AI"
+    }
+   ],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "Thursday assorted links",
+     "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year\u2019s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Top 5 AI Software Development Trends of 2026",
+     "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+     "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "The State of Agent Engineering \u2014 Harrison Chase & Julia Schottenstein, LangChain",
+     "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That\u2019s Harrison Chase\u2019s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+     "url": "https://latent.space/p/langchain-agents/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Astra on US Institutions Most In Need of Reform",
+     "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+     "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+     "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "The LARP Gap",
+     "summary": "Chinese leaders learn to knife-fight. Ours write memos.",
+     "url": "https://www.chinatalk.media/p/the-larp-gap",
+     "source": "ChinaTalk"
+    },
+    {
+     "headline": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+     "summary": "December 16, 2026 \u2014 Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "That was then, this is now (Cuba fact of the day)",
+     "summary": "\u2026the Trump administration has made the Cuban government and its people highly dependent on the United States for everything from food to fuel. It has done so by turning the 64-year-old U.S. trade embargo against Cuba on its head. Instead of banning most American commerce with Cuba, President Trump\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "yanstd888/awesome-free-ai: Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and\u2026",
+     "summary": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+     "url": "https://github.com/yanstd888/awesome-free-ai",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-17T17:58+00:00",
+  "window_start": "2026-12-17T06:12+00:00",
+  "window_end": "2026-12-17T17:58+00:00",
+  "candidate_count": 41,
+  "model": "free (no LLM)"
+ }
+}
