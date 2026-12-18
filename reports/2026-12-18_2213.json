@@ -1,0 +1,133 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
+   "why_it_matters": "",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "Ars Technica AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Muse Glimmer 30B",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50957517",
+     "url": "https://dev.meta.ai/models/muse-glimmer",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50957204",
+     "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50956920",
+     "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50956530",
+     "url": "https://github.com/V3sr/chonk.cpp",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50955160",
+     "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anna's Archive Torrent Swarm Triage",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50955002",
+     "url": "https://project-elyx.github.io/ATor/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50954980",
+     "url": "https://github.com/emberian/swarmholler",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
+     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+     "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+     "source": "Ars Technica AI"
+    }
+   ],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+     "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open\u2026",
+     "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Control evals are pretty cursed",
+     "summary": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mostly a bid to be clear about how weak the evidence is for justifying safety.\u2026",
+     "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+     "source": "Alignment Forum"
+    },
+    {
+     "headline": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+     "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "2026.51: Widgets and Workbenches",
+     "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+     "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+     "source": "Stratechery"
+    },
+    {
+     "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+     "summary": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+     "url": "https://latent.space/p/databricks-unity-ontology/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "zarockfat/zhanggungun-ai-course: \u5f20\u6eda\u6eda\u5f00\u6e90\u7684 AI \u6559\u5b66\u89c6\u9891\u300a\u5f20\u6eda\u6eda\u7684 AI \u6280\u80fd\u6811\u300b\uff5c107 \u96c6\u514d\u8d39\u4e2d\u6587\u52a8\u753b\u8bfe\uff0c8 \u4e2a\u5b66\u4e60\u9636\u6bb5\uff0c\u9644\u8bb2\u7a3f\u3001\u5b57\u5e55\u3001\u7ec3\u4e60\u548c\u6e90\u7801\u3002\u4ece\u96f6\u57fa\u7840\u5b66 AI\u3001\u63d0\u793a\u8bcd\u3001\u77e5\u8bc6\u5e93\u3001\u81ea\u52a8\u5316\u3001\u667a\u80fd\u4f53\u548c\u7f16\u7a0b\u3002",
+     "summary": "\u5f20\u6eda\u6eda\u5f00\u6e90\u7684 AI \u6559\u5b66\u89c6\u9891\u300a\u5f20\u6eda\u6eda\u7684 AI \u6280\u80fd\u6811\u300b\uff5c107 \u96c6\u514d\u8d39\u4e2d\u6587\u52a8\u753b\u8bfe\uff0c8 \u4e2a\u5b66\u4e60\u9636\u6bb5\uff0c\u9644\u8bb2\u7a3f\u3001\u5b57\u5e55\u3001\u7ec3\u4e60\u548c\u6e90\u7801\u3002\u4ece\u96f6\u57fa\u7840\u5b66 AI\u3001\u63d0\u793a\u8bcd\u3001\u77e5\u8bc6\u5e93\u3001\u81ea\u52a8\u5316\u3001\u667a\u80fd\u4f53\u548c\u7f16\u7a0b\u3002",
+     "url": "https://github.com/zarockfat/zhanggungun-ai-course",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "agentrail-co/agentrail: Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
+     "summary": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
+     "url": "https://github.com/agentrail-co/agentrail",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-18T22:13+00:00",
+  "window_start": "2026-12-18T17:45+00:00",
+  "window_end": "2026-12-18T22:13+00:00",
+  "candidate_count": 17,
+  "model": "free (no LLM)"
+ }
+}
