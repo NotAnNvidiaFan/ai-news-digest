@@ -1,0 +1,79 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+   "why_it_matters": "",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50968901",
+     "url": "https://news.ycombinator.com/item?id=50968901",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "It's Time to Declaude",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50968602",
+     "url": "https://twitter.com/ylecun/status/2134295429923676256",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50968353",
+     "url": "https://news.ycombinator.com/item?id=50968353",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Brilliant computer chip Din\u00e9 weaving",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50967977",
+     "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50967788",
+     "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "Debt information and legal institutions in ancient Greece",
+     "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
+     "source": "Marginal Revolution"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-19T21:30+00:00",
+  "window_start": "2026-12-19T17:12+00:00",
+  "window_end": "2026-12-19T21:30+00:00",
+  "candidate_count": 8,
+  "model": "free (no LLM)"
+ }
+}
