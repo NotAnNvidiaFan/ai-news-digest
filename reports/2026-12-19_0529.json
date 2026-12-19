@@ -1,0 +1,79 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Expanding our safeguards on AI research",
+   "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50960304",
+   "why_it_matters": "",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Hacker News"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Expanding our safeguards on AI research",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50960304",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Muse Video 2",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50960160",
+     "url": "https://dev.meta.ai/models/muse-video",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "ChatGPT\u2019s Skydive voice control is now on Windows",
+     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"\u2026",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "John Burn-Murdoch on improvements in teen mental health",
+     "summary": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. \u201cThis is exactly the kind of news we\u2019ve been hoping for,\u201d he told me. \u201cBut we shouldn\u2019t mistake\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "morel-ai-lab/morel-flash: Open linear-time language model research by MoreL AI / \u58a8\u7406AI \u2014 delta-rule matrix memory + decay gating + half sliding-window attention.",
+     "summary": "Open linear-time language model research by MoreL AI / \u58a8\u7406AI \u2014 delta-rule matrix memory + decay gating + half sliding-window attention.",
+     "url": "https://github.com/morel-ai-lab/morel-flash",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-19T05:29+00:00",
+  "window_start": "2026-12-18T22:13+00:00",
+  "window_end": "2026-12-19T05:29+00:00",
+  "candidate_count": 8,
+  "model": "free (no LLM)"
+ }
+}
