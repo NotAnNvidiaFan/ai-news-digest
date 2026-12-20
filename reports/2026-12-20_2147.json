@@ -1,0 +1,81 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "US Senate passes new chip export controls",
+   "summary": "The House could take up the bill on Monday.",
+   "why_it_matters": "",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50980867",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "3FS: High Performance Distributed Filesystem",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50979897",
+     "url": "https://github.com/deepseek-ai/3fs",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Please consider making Rattle private",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50979555",
+     "url": "https://github.com/anthropics/rattle/issues/1307",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "US Senate passes new chip export controls",
+     "summary": "The House could take up the bill on Monday.",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+     "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release. You should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work for better & worse.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Toward a theory of which countries have good food",
+     "summary": "In my view, the most important factors for predicting how great a country\u2019s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and desire for excellence in the culture Access to a wide variety of ingredients\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "zhu-j-faceonlive/diffusers.js: Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+     "summary": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+     "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-20T21:47+00:00",
+  "window_start": "2026-12-20T17:25+00:00",
+  "window_end": "2026-12-20T21:47+00:00",
+  "candidate_count": 8,
+  "model": "free (no LLM)"
+ }
+}
