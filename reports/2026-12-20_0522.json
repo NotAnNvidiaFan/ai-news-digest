@@ -1,0 +1,98 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+   "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972876",
+   "why_it_matters": "",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "Hacker News"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972876",
+     "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972864",
+     "url": "https://github.com/gianklug/esp-dect",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claudnt: A chatbot that refuses every request",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972693",
+     "url": "https://www.daniellitt.com/research-preview/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972351",
+     "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50972208",
+     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Don't pay Claude API rates",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50971112",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "I suspect that many extended families now have a story of a family member whose medical issue of some significance was caught by an LLM. The next set of common \u201cgood AI\u201d family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also\u2026",
+     "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Five Basic Questions About Reward Hacking on METR Tasks",
+     "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers\u2019 explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the\u2026",
+     "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+     "source": "Alignment Forum"
+    },
+    {
+     "headline": "Quoting Maciej Ceg\u0142owski",
+     "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities\u2026",
+     "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "LarryWg/freedive: An open-source Skydive alternative for Android.",
+     "summary": "An open-source Skydive alternative for Android.",
+     "url": "https://github.com/LarryWg/freedive",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-20T05:22+00:00",
+  "window_start": "2026-12-19T21:30+00:00",
+  "window_end": "2026-12-20T05:22+00:00",
+  "candidate_count": 11,
+  "model": "free (no LLM)"
+ }
+}
