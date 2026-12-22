@@ -1,0 +1,245 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "*The Race for Rare Earths*",
+   "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World\u2019s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the\u2026",
+   "why_it_matters": "",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+   "source": "Marginal Revolution"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51002442",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51001491",
+     "url": "https://github.com/day50-dev/unrefuse",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Sitting Congress members have ties to Anthropic",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51001448",
+     "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51000903",
+     "url": "https://news.ycombinator.com/item?id=51000903",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51000839",
+     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Kimi K3.2 Flash",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51000756",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Cwaude's Constitution",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51000311",
+     "url": "https://anthwopic.com/constitution-2026",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "We are entering the software singularity",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50999769",
+     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Apple Container (2025)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50999318",
+     "url": "https://github.com/apple/container",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "\"I can't give you that tokenizer\"",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50999227",
+     "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50998800",
+     "url": "https://iacr.org/policy/ai_statement.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=50997945",
+     "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the\u2026",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "summary": "Nvidia CEO Jensen Huang\u2019s affairs galvanized Congress to pass sweeping measures designed to slow China\u2019s development of advanced AI.",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "summary": "Developers are turning free data export into shareable cards.",
+     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m"
+    },
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don\u2019t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn\u2019t actually improved much over the year.",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "*The Race for Rare Earths*",
+     "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World\u2019s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+     "summary": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Quoting Artificial Analysis",
+     "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer\u2026",
+     "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for\u2026",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+     "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, \u201cIs it still worth learning to code?\u201d",
+     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+     "source": "Ahead of AI"
+    },
+    {
+     "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+     "summary": "Hi, I\u2019m Sebastian Raschka.",
+     "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+     "source": "Ahead of AI"
+    },
+    {
+     "headline": "RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+     "summary": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+     "url": "https://github.com/RNA4219/NemoSand",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Hajimi0721owo/HachiMic: \u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
+     "summary": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
+     "url": "https://github.com/Hajimi0721owo/HachiMic",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "Naton1/printer: Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every\u2026",
+     "summary": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options,\u2026",
+     "url": "https://github.com/Naton1/printer",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "biomklfasery/decepticon: decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph \u2014 planning, recon, verification and a reviewable evidence chain.",
+     "summary": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph \u2014 planning, recon, verification and a reviewable evidence chain.",
+     "url": "https://github.com/biomklfasery/decepticon",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "bharinosha/t3code: t3code: control Claude Code / Codex from your phone or any computer \u2014 cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+     "summary": "t3code: control Claude Code / Codex from your phone or any computer \u2014 cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+     "url": "https://github.com/bharinosha/t3code",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "khang99kl/orca: orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+     "summary": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+     "url": "https://github.com/khang99kl/orca",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "appergb/Qwen4-8G-Turbo: \u26a1 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context \u00b7 99.80% Agent Prefix Cache \u00b7 OpenAI-Compatible (Full Source, Portable Release &\u2026",
+     "summary": "\u26a1 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context \u00b7 99.80% Agent Prefix Cache \u00b7 OpenAI-Compatible (Full Source, Portable Release & Benchmarks)",
+     "url": "https://github.com/appergb/Qwen4-8G-Turbo",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "ZeeMaicee/project-blueprint: Project Blueprint \u2014 portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack,\u2026",
+     "summary": "Project Blueprint \u2014 portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
+     "url": "https://github.com/ZeeMaicee/project-blueprint",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "yushu-ing/MacOverseas: \u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM,\u2026",
+     "summary": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass \u00b7 \u4e2d\u6587/\u65e5\u672c\u8a9e/EN)",
+     "url": "https://github.com/yushu-ing/MacOverseas",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-22T06:52+00:00",
+  "window_start": "2026-12-21T21:10+00:00",
+  "window_end": "2026-12-22T06:52+00:00",
+  "candidate_count": 35,
+  "model": "free (no LLM)"
+ }
+}
