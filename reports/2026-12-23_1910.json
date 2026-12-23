@@ -1,0 +1,341 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "why_it_matters": "",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51026332",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Beating optimized CUDA with ordinary Rust",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51025260",
+     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI also becomes unusable \u2013 what next?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51025085",
+     "url": "https://news.ycombinator.com/item?id=51025085",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Tell HN: Anthropic doesn't need you forever",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51025030",
+     "url": "https://news.ycombinator.com/item?id=51025030",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "GLM-5.4 Weights Released",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51023701",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "People who benefit most from AI are mid/late-career who built stuff by hand",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51023381",
+     "url": "https://twitter.com/SeanTrende/status/2135517769538101625",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "What Claude 3D Builds produces",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51023248",
+     "url": "https://compilecad.com/claude-3d-builds",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51023153",
+     "url": "https://yle.fi/a/74-20263893",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51022963",
+     "url": "https://github.com/erfanzar/inferrex",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "The great AI freakout is coming",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51022760",
+     "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51022703",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Undocumented Hacker News Features",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51022690",
+     "url": "https://github.com/minimaxir/hacker-news-undocumented",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Chopstick-RL: open RL environment for Starship booster recovery",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51022230",
+     "url": "https://github.com/darshi1337/chopstick-rl",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Cubicles",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51021826",
+     "url": "https://karimmaassen.com/cubicles/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51021662",
+     "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: What is your experience with DeepSeek harness?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51021542",
+     "url": "https://news.ycombinator.com/item?id=51021542",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Are We Starting to Talk Like Chatbots?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51021197",
+     "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51020354",
+     "url": "https://news.ycombinator.com/item?id=51020354",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Tell HN: Claude Is Stopping My Everything",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51019938",
+     "url": "https://news.ycombinator.com/item?id=51019938",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: Elda \u2013 Erlang with a simpler syntax and a live-reloading shell",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51019509",
+     "url": "https://github.com/otthe/elda",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Baldur's Gate II",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51019482",
+     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Using GitHub from IPv6-only hosts",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51019417",
+     "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Moonshot Kimi 3.2 Flash",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51019176",
+     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+     "summary": "Without good prompts, AI writes too many words too quickly.",
+     "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
+     "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "See the data behind our investigation of deaths at the border",
+     "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information\u2026",
+     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+     "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol\u2026",
+     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "source": "MIT Tech Review AI"
+    },
+    {
+     "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "US AI regulations, from principles to (a lack of) actions",
+     "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+     "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+     "source": "Ars Technica AI"
+    },
+    {
+     "headline": "Claude is refusing to do a ton of math now",
+     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Friend\u2019s AI pendant is now $999 per month",
+     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Meta is glasslighting me on smart glasses privacy",
+     "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically\u2026",
+     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+     "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center\u2019s overall energy consumption \u2014 and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast\u2026",
+     "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+     "source": "IEEE Spectrum AI"
+    },
+    {
+     "headline": "No human in the loop",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.\u2026",
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "This $99 phone has a vibe-codable OS",
+     "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships\u2026",
+     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+     "summary": "The conversation around artificial intelligence and higher education shouldn\u2019t just be about cheating.",
+     "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+     "summary": "Estonia\u2019s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+     "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+     "source": "Wired AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "I showed OpenAI\u2019s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its (quite reasonable) strategy for me. Every part of that would have been impossible months ago",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+    },
+    {
+     "author": "Bluesky @natolambert.bsky.social",
+     "handle": "",
+     "quote": "GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped models out there to study. huggingface.co/zai-org/GLM-...",
+     "context": "",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b"
+    },
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "New on the Datasette Advent calendar: Using OpenTelemetry Traces in Datasette to fix slow SQL by @alexgarcia.xyz - if you're unfamiliar with OpenTelemetry and tracing this is a great intro even if you don't plan to use it with Datasette yourself datasette.io/videos/day-2...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n5danq6lnk2e"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Wednesday assorted links",
+     "summary": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly excellent, I am now subscribed (for free). Here is GPT on them, sounds great! 5.\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+     "summary": "We talk to Open AI developer experience lead Vaibhav \u201cVB\u201d Srivastav about 3 new modes of interaction in agentic coding.",
+     "url": "https://latent.space/p/openai-agentic-modes/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Quoting Boris Cherny",
+     "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it\u2019s nearly 100% , and I haven\u2019t written a line by hand in over a year. [...] When I started the Claude Code team, we built\u2026",
+     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "Australia fact of the day",
+     "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia\u2019s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. \u201cIt\u2019s a homegrown downturn,\u201d Bloxham\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] The $100M market for your company's data",
+     "summary": "December 22, 2026 \u2014 A founder got $25K for his codebase. One of OpenHands\u2019 biggest customers wants the whole company.",
+     "url": "https://latent.space/p/ainews-openhands-micro1/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+     "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+     "url": "https://github.com/erfanzar/inferrax",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "quanliew28/baremetal.llm: We deleted the operating system and the phone still runs an LLM. \ud83d\udd25 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU,\u2026",
+     "summary": "We deleted the operating system and the phone still runs an LLM. \ud83d\udd25 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+     "url": "https://github.com/quanliew28/baremetal.llm",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "dominikbraun/antitype: Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls.",
+     "summary": "Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers video calls.",
+     "url": "https://github.com/dominikbraun/antitype",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "ruletascasiteveo1-bot/coregold-usdt-vcc-adobe-turn-off-generative-ai-creator-card-isolation-guide: Adobe \u5ba3\u5e03\u5141\u8bb8 Photoshop \u4e0e Lightroom \u7528\u6237\u81ea\u4e3b\u5173\u95ed\u751f\u6210\u5f0f AI \u529f\u80fd\u2014\u2014\u8bbe\u8ba1\u5708\u5de5\u4f5c\u6d41\u6b63\u5728\u8d70\u5411\u201c\u57fa\u7840\u8f6f\u4ef6 + \u72ec\u7acb AI \u5f15\u64ce\u201d\u81ea\u7531\u7ec4\u5408\uff0c\u6df1\u5ea6\u62c6\u89e3\u8bbe\u8ba1\u5e08\u4e0e\u6444\u5f71\u5e08\u600e\u4e48\u7528\u2026",
+     "summary": "Adobe \u5ba3\u5e03\u5141\u8bb8 Photoshop \u4e0e Lightroom \u7528\u6237\u81ea\u4e3b\u5173\u95ed\u751f\u6210\u5f0f AI \u529f\u80fd\u2014\u2014\u8bbe\u8ba1\u5708\u5de5\u4f5c\u6d41\u6b63\u5728\u8d70\u5411\u201c\u57fa\u7840\u8f6f\u4ef6 + \u72ec\u7acb AI \u5f15\u64ce\u201d\u81ea\u7531\u7ec4\u5408\uff0c\u6df1\u5ea6\u62c6\u89e3\u8bbe\u8ba1\u5e08\u4e0e\u6444\u5f71\u5e08\u600e\u4e48\u7528 CoreGold \u865a\u62df\u5361 \u5b9e\u73b0\u201c\u4e3b\u529b\u8ba2\u9605\u7a33\u7eed\u8d39 + \u5916\u90e8\u751f\u56fe\u4e0d\u8d85\u652f\u201d\u3002",
+     "url": "https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-adobe-turn-off-generative-ai-creator-card-isolation-guide",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-23T19:10+00:00",
+  "window_start": "2026-12-23T06:17+00:00",
+  "window_end": "2026-12-23T19:10+00:00",
+  "candidate_count": 51,
+  "model": "free (no LLM)"
+ }
+}
