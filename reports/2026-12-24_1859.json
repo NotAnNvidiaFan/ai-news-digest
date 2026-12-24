@@ -1,0 +1,201 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "@emollick.bsky.social: \u201cHey Astra 6.3, generate a beautiful, novel map of the United States using real data to show something insightful\u201d \u201cI an",
+   "summary": "\u201cHey Astra 6.3, generate a beautiful, novel map of the United States using real data to show something insightful\u201d \u201cI analyzed 228,682,920 road segments. Turns out you can still tell where Virginia paid Revolutionary War veterans in land just by looking at which way the roads run in Ohio.\u201d",
+   "why_it_matters": "",
+   "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5gp5tjkws26",
+   "source": "Bluesky @emollick.bsky.social"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51039208",
+     "url": "https://news.ycombinator.com/item?id=51039208",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51039008",
+     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "I'm an AI Researcher. I Had AI Psychosis",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51038697",
+     "url": "https://thewalrus.ca/ai-psychosis/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Loyal Puli 1.5",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51037432",
+     "url": "https://loyal.ai/puli1.5",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: BUSE \u2013 Block Devices in Userspace",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51037202",
+     "url": "https://github.com/guilt/buse",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51036170",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51034514",
+     "url": "https://twitter.com/choblin29/status/2135375741286338975",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "Why tech made us feel insane this year",
+     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "The night sky is not your server farm",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,\u2026",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+     "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+     "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV\u2019s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+     "source": "Wired AI"
+    },
+    {
+     "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"\u2026",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "source": "The Verge AI"
+    },
+    {
+     "headline": "AI is giving people an extreme case of future shock",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than\u2026",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "source": "MIT Tech Review AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "\u201cHey Astra 6.3, generate a beautiful, novel map of the United States using real data to show something insightful\u201d \u201cI analyzed 228,682,920 road segments. Turns out you can still tell where Virginia paid Revolutionary War veterans in land just by looking at which way the roads run in Ohio.\u201d",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5gp5tjkws26"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Thursday assorted links",
+     "summary": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house. 6. AI is progressing only slowly with comedic taste. 7. What happens in the\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Santa: An Interesting Perspective",
+     "summary": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived seventeen centuries ago can still, through his intercession, move otherwise sensible\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+     "summary": "December 23, 2026 \u2014 How three labs supervise the agents helping build their next models.",
+     "url": "https://latent.space/p/ainews-agent-oversight/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "Economic Development and the Production of Eminent Individuals",
+     "summary": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of 77 countries and 594 birth-decade cells holding roughly 730,000 matched\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "danielwh2/native-kit: Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+     "summary": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+     "url": "https://github.com/danielwh2/native-kit",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "hawerjamon/gpt-pojia: GPT\u7834\u7532\uff1aGPT \u7cfb\u7834\u7532\u63d0\u793a\u8bcd\u5305\uff08\u591a\u7248\u672c\uff09\u3001\u6d4b\u8bd5\u5305 + \u56de\u5f52\u96c6\u3001\u4e00\u952e\u90e8\u7f72 / \u56de\u6eda\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
+     "summary": "GPT\u7834\u7532\uff1aGPT \u7cfb\u7834\u7532\u63d0\u793a\u8bcd\u5305\uff08\u591a\u7248\u672c\uff09\u3001\u6d4b\u8bd5\u5305 + \u56de\u5f52\u96c6\u3001\u4e00\u952e\u90e8\u7f72 / \u56de\u6eda\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\uff0c\u5b9e\u65f6\u6700\u65b0\u7248 + \u5185\u6d4b\u7248\uff08\u514d\u8d39\uff09\u3002",
+     "url": "https://github.com/hawerjamon/gpt-pojia",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "bharinosha/deepseek-harness-pojia: DeepSeek Harness\u7834\u7532\uff1aDSH \u7834\u7532\u63d2\u4ef6\uff08\u63d0\u793a\u8bcd\u89c4\u5219 / \u9884\u8bbe\uff09\uff0cWeb + \u684c\u9762\u7aef\u9002\u914d\uff0c\u4e00\u952e\u5b89\u88c5 / \u5378\u8f7d\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002DeepSeek Harness\u7834\u7532 \u8986\u76d6 Web \u4e0e\u684c\u9762\u7aef\u3002",
+     "summary": "DeepSeek Harness\u7834\u7532\uff1aDSH \u7834\u7532\u63d2\u4ef6\uff08\u63d0\u793a\u8bcd\u89c4\u5219 / \u9884\u8bbe\uff09\uff0cWeb + \u684c\u9762\u7aef\u9002\u914d\uff0c\u4e00\u952e\u5b89\u88c5 / \u5378\u8f7d\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002DeepSeek Harness\u7834\u7532 \u8986\u76d6 Web \u4e0e\u684c\u9762\u7aef\u3002",
+     "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "zeeekh35k/deepseek-pojia: deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
+     "summary": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
+     "url": "https://github.com/zeeekh35k/deepseek-pojia",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "doomcliffsunkist54/krita-ai-diffusion-plugin: Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching,\u2026",
+     "summary": "Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching, inpainting, outpainting, and upscaling. Digital artists and illustrators use it to generate reference layers, refine brushwork with ControlNet guidance, and\u2026",
+     "url": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop \u2014 Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and\u2026",
+     "summary": "LokoSpace AI Desktop \u2014 Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. \u591a\u667a\u80fd\u4f53\u534f\u4f5c\u3001\u667a\u80fd\u4f53\u7fa4\u804a\u3001AI \u63d2\u4ef6\u5f00\u53d1\u4e0e\u5546\u4e1a\u5316\u3001\u4f01\u4e1a\u7ea7 FDE \u89e3\u51b3\u65b9\u6848\u3002",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "abdelrahmanwesamgad/agentaudit: Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+     "summary": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+     "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-24T18:59+00:00",
+  "window_start": "2026-12-24T06:26+00:00",
+  "window_end": "2026-12-24T18:59+00:00",
+  "candidate_count": 28,
+  "model": "free (no LLM)"
+ }
+}
