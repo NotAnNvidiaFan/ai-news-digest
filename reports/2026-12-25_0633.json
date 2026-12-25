@@ -1,0 +1,465 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Merry Christmas!",
+   "summary": "The post Merry Christmas! appeared first on Marginal REVOLUTION .",
+   "why_it_matters": "",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
+   "source": "Marginal Revolution"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "Ombrine \u2013 a web browser written from scratch in Go",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51043687",
+     "url": "https://github.com/ombrine/ombrine",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51043481",
+     "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "A full 0-click AirDrop chain from a TLS bug",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51043148",
+     "url": "https://calif.io/research/airdrop",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Tell HN: Merry Christmas",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51042923",
+     "url": "https://news.ycombinator.com/item?id=51042923",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51042083",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @simonwillison.net",
+     "handle": "",
+     "quote": "Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite datasette.io/videos/day-2...",
+     "context": "",
+     "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Merry Christmas!",
+     "summary": "The post Merry Christmas! appeared first on Marginal REVOLUTION .",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+     "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms\u2026",
+     "url": "https://arxiv.org/abs/2612.39780",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Safe Automated Research",
+     "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to\u2026",
+     "url": "https://arxiv.org/abs/2612.39815",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Design and Analysis of Nano Medical Foundation Models",
+     "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural\u2026",
+     "url": "https://arxiv.org/abs/2612.39824",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+     "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance\u2026",
+     "url": "https://arxiv.org/abs/2612.39826",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+     "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask\u2026",
+     "url": "https://arxiv.org/abs/2612.39836",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+     "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can\u2026",
+     "url": "https://arxiv.org/abs/2612.39837",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+     "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider\u2026",
+     "url": "https://arxiv.org/abs/2612.39856",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+     "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates\u2026",
+     "url": "https://arxiv.org/abs/2612.39857",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+     "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that\u2026",
+     "url": "https://arxiv.org/abs/2612.39907",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+     "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming\u2026",
+     "url": "https://arxiv.org/abs/2612.39937",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+     "summary": "arXiv:2612.39938v1 Announce Type: new Abstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to\u2026",
+     "url": "https://arxiv.org/abs/2612.39938",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Inference-Time Attention Manipulation",
+     "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention\u2026",
+     "url": "https://arxiv.org/abs/2612.39943",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+     "summary": "arXiv:2612.40053v1 Announce Type: new Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE\u2026",
+     "url": "https://arxiv.org/abs/2612.40053",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+     "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the\u2026",
+     "url": "https://arxiv.org/abs/2612.40074",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+     "summary": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI\u2026",
+     "url": "https://arxiv.org/abs/2612.40075",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+     "summary": "arXiv:2612.40123v1 Announce Type: new Abstract: We consider an agent who acts autonomously in a finite-state system, executing actions to change the system's state. Starting in a unique initial state, the task of the agent is to execute a sequence of actions, such that the system reaches some goal\u2026",
+     "url": "https://arxiv.org/abs/2612.40123",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Agentic AI in Project Management",
+     "summary": "arXiv:2612.40131v1 Announce Type: new Abstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis\u2026",
+     "url": "https://arxiv.org/abs/2612.40131",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+     "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key\u2026",
+     "url": "https://arxiv.org/abs/2612.40152",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+     "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored\u2026",
+     "url": "https://arxiv.org/abs/2612.40172",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+     "summary": "arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in\u2026",
+     "url": "https://arxiv.org/abs/2612.40230",
+     "source": "arXiv cs.AI"
+    },
+    {
+     "headline": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+     "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that\u2026",
+     "url": "https://arxiv.org/abs/2612.39779",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "HandyMem: A Live Conversational Memory System for Edge Devices",
+     "summary": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and\u2026",
+     "url": "https://arxiv.org/abs/2612.39825",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
+     "summary": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce\u2026",
+     "url": "https://arxiv.org/abs/2612.39838",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+     "summary": "arXiv:2612.39864v1 Announce Type: new Abstract: When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed\u2026",
+     "url": "https://arxiv.org/abs/2612.39864",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+     "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score\u2026",
+     "url": "https://arxiv.org/abs/2612.39880",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Domain Robust, Fast, And Compact Neural Language Models",
+     "summary": "arXiv:2612.39947v1 Announce Type: new Abstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain\u2026",
+     "url": "https://arxiv.org/abs/2612.39947",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+     "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models\u2026",
+     "url": "https://arxiv.org/abs/2612.39960",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+     "summary": "arXiv:2612.39962v1 Announce Type: new Abstract: A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from\u2026",
+     "url": "https://arxiv.org/abs/2612.39962",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+     "summary": "arXiv:2612.39972v1 Announce Type: new Abstract: How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated\u2026",
+     "url": "https://arxiv.org/abs/2612.39972",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
+     "summary": "arXiv:2612.39997v1 Announce Type: new Abstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline\u2026",
+     "url": "https://arxiv.org/abs/2612.39997",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+     "summary": "arXiv:2612.40000v1 Announce Type: new Abstract: A search agent is expected to look up what it does not know. Often it arrives with a good hunch: a number from the answer. In 1,499 recorded sessions of four language models on everyday questions, the first queries, written before any result, contain\u2026",
+     "url": "https://arxiv.org/abs/2612.40000",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+     "summary": "arXiv:2612.40022v1 Announce Type: new Abstract: Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs'\u2026",
+     "url": "https://arxiv.org/abs/2612.40022",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+     "summary": "arXiv:2612.40094v1 Announce Type: new Abstract: Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192\u2026",
+     "url": "https://arxiv.org/abs/2612.40094",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+     "summary": "arXiv:2612.40097v1 Announce Type: new Abstract: LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to\u2026",
+     "url": "https://arxiv.org/abs/2612.40097",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+     "summary": "arXiv:2612.40121v1 Announce Type: new Abstract: Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard\u2026",
+     "url": "https://arxiv.org/abs/2612.40121",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+     "summary": "arXiv:2612.40127v1 Announce Type: new Abstract: AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in\u2026",
+     "url": "https://arxiv.org/abs/2612.40127",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+     "summary": "arXiv:2612.40183v1 Announce Type: new Abstract: Vision-language models (VLMs) are widely deployed on continuous visual streams for live video commentary, proactive assistance, and real-time control in dynamic graphical interfaces and games. Existing streaming VLMs perceive sequentially and write\u2026",
+     "url": "https://arxiv.org/abs/2612.40183",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Enhancing LLM Factuality for Structured Data",
+     "summary": "arXiv:2612.40200v1 Announce Type: new Abstract: Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to\u2026",
+     "url": "https://arxiv.org/abs/2612.40200",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+     "summary": "arXiv:2612.40208v1 Announce Type: new Abstract: Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail\u2026",
+     "url": "https://arxiv.org/abs/2612.40208",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+     "summary": "arXiv:2612.40210v1 Announce Type: new Abstract: We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored.\u2026",
+     "url": "https://arxiv.org/abs/2612.40210",
+     "source": "arXiv cs.CL"
+    },
+    {
+     "headline": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+     "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and\u2026",
+     "url": "https://arxiv.org/abs/2612.39772",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+     "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such\u2026",
+     "url": "https://arxiv.org/abs/2612.39812",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+     "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory\u2026",
+     "url": "https://arxiv.org/abs/2612.39832",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+     "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one\u2026",
+     "url": "https://arxiv.org/abs/2612.39875",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Learning with Erasures",
+     "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which\u2026",
+     "url": "https://arxiv.org/abs/2612.39885",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+     "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under\u2026",
+     "url": "https://arxiv.org/abs/2612.39913",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Scaling Laws of Machine Learning Conference Peer Review",
+     "summary": "arXiv:2612.39915v1 Announce Type: new Abstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with\u2026",
+     "url": "https://arxiv.org/abs/2612.39915",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+     "summary": "arXiv:2612.39928v1 Announce Type: new Abstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex\u2026",
+     "url": "https://arxiv.org/abs/2612.39928",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
+     "summary": "arXiv:2612.39951v1 Announce Type: new Abstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product\u2026",
+     "url": "https://arxiv.org/abs/2612.39951",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+     "summary": "arXiv:2612.39959v1 Announce Type: new Abstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can\u2026",
+     "url": "https://arxiv.org/abs/2612.39959",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Grid Optimization Foundational Models with Multi-Task Pre-Training",
+     "summary": "arXiv:2612.39979v1 Announce Type: new Abstract: Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical methods. The vast majority of prior work in this\u2026",
+     "url": "https://arxiv.org/abs/2612.39979",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Retain-Forget Limits and Tradeoffs in Machine Unlearning with Partial Information",
+     "summary": "arXiv:2612.40003v1 Announce Type: new Abstract: Machine unlearning is commonly framed as an approximation to retraining on the retained data. While prior literature typically characterizes unlearning as a tradeoff between computational efficiency and accuracy, this work reframes the task as an\u2026",
+     "url": "https://arxiv.org/abs/2612.40003",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+     "summary": "arXiv:2612.40043v1 Announce Type: new Abstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However,\u2026",
+     "url": "https://arxiv.org/abs/2612.40043",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+     "summary": "arXiv:2612.40052v1 Announce Type: new Abstract: Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first\u2026",
+     "url": "https://arxiv.org/abs/2612.40052",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
+     "summary": "arXiv:2612.40054v1 Announce Type: new Abstract: Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a\u2026",
+     "url": "https://arxiv.org/abs/2612.40054",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+     "summary": "arXiv:2612.40067v1 Announce Type: new Abstract: Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the\u2026",
+     "url": "https://arxiv.org/abs/2612.40067",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Hybrid Linear Bandits with Biased Offline Data",
+     "summary": "arXiv:2612.40103v1 Announce Type: new Abstract: Linear bandits have been extensively studied due to their broad applications and solid theoretical foundations. However, purely online algorithms often suffer from high exploration costs, while purely offline approaches critically depend on the\u2026",
+     "url": "https://arxiv.org/abs/2612.40103",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+     "summary": "arXiv:2612.40122v1 Announce Type: new Abstract: Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from\u2026",
+     "url": "https://arxiv.org/abs/2612.40122",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+     "summary": "arXiv:2612.40128v1 Announce Type: new Abstract: Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them\u2026",
+     "url": "https://arxiv.org/abs/2612.40128",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Minimax Optimal Regret for Bandits with Multiple Optimal Arms",
+     "summary": "arXiv:2612.40129v1 Announce Type: new Abstract: We study multi-armed bandits with multiple optimal arms, a setting motivated by practical decision-making applications in which many candidates perform equally well. For $K$-armed bandits with $A$ optimal arms over horizon $T$, the minimax regret is\u2026",
+     "url": "https://arxiv.org/abs/2612.40129",
+     "source": "arXiv cs.LG"
+    },
+    {
+     "headline": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite,\u2026",
+     "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+     "source": "Simon Willison"
+    },
+    {
+     "headline": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+     "summary": "Greptile\u2019s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+     "url": "https://latent.space/p/greptile/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "cscsearching/ai-api-price-calculator: AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\uff5cClaude Code \u548c Codex \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u6309\u6a21\u578b\u67e5 GPT\u3001Claude\u3001Gemini\u3001DeepSeek \u4e2d\u8f6c\u7ad9\u6392\u540d\uff0c\u5bf9\u6bd4\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c API \u4ef7\u683c\u3002\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\u80fd\u7701\u591a\u5c11\u94b1\uff1f\u7ed3\u5408 Token \u5355\u4ef7\u3001\u7f13\u5b58\u548c\u91cd\u8bd5\u6210\u672c\u505a\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3002\u9644 AI\u2026",
+     "summary": "AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\uff5cClaude Code \u548c Codex \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u6309\u6a21\u578b\u67e5 GPT\u3001Claude\u3001Gemini\u3001DeepSeek \u4e2d\u8f6c\u7ad9\u6392\u540d\uff0c\u5bf9\u6bd4\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c API \u4ef7\u683c\u3002\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\u80fd\u7701\u591a\u5c11\u94b1\uff1f\u7ed3\u5408 Token \u5355\u4ef7\u3001\u7f13\u5b58\u548c\u91cd\u8bd5\u6210\u672c\u505a\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3002\u9644 AI \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c\u3001\u4e2d\u8f6c\u7ad9\u68c0\u6d4b\u8bb0\u5f55\u8868\u3001\u5b9e\u6d4b\u6708\u62a5\u548c\u79bb\u7ebf\u8d39\u7528\u8ba1\u7b97\u5668\u3002",
+     "url": "https://github.com/cscsearching/ai-api-price-calculator",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "MateuszJuszczyk/t3-openbot: Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions.",
+     "summary": "Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions.",
+     "url": "https://github.com/MateuszJuszczyk/t3-openbot",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-25T06:33+00:00",
+  "window_start": "2026-12-24T18:59+00:00",
+  "window_end": "2026-12-25T06:33+00:00",
+  "candidate_count": 72,
+  "model": "free (no LLM)"
+ }
+}
