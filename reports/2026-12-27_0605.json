@@ -1,0 +1,104 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51070257",
+   "why_it_matters": "",
+   "url": "https://osaidefense.org/",
+   "source": "Hacker News"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "OSAI Defense: AI You Control, Not AI That Controls You",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51070257",
+     "url": "https://osaidefense.org/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: How Would AI Smell?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51069669",
+     "url": "https://news.ycombinator.com/item?id=51069669",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Show HN: An ESP32 Car Gauge",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51069573",
+     "url": "https://github.com/zhengnanli/round-gauge",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Offline 2026 IRS Schedule C bank CSV categorizer",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51069516",
+     "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "US bill would require identity checks to download certain AI models",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51068225",
+     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Can AI do your taxes? Not quite yet",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51067754",
+     "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Windows to get real NVMe support",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51067649",
+     "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: What skills do you want to develop or improve in 2027?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51067587",
+     "url": "https://news.ycombinator.com/item?id=51067587",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: Is your 3D printer worth the time and money?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51067585",
+     "url": "https://news.ycombinator.com/item?id=51067585",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [],
+   "influencer_takes": [
+    {
+     "author": "Bluesky @emollick.bsky.social",
+     "handle": "",
+     "quote": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree. I had Astra rebuild his view. Napoleon couldn\u2019t see them before the attack, but might have spotted them earlier. waterloo-sightlines.netlify.app",
+     "context": "",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5md2inbfs2s"
+    }
+   ],
+   "research_radar": [
+    {
+     "headline": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+     "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. \u201cModels actually know when they\u2019re cheating.\u201d \u2014 Daniel Balsam A coding agent recognizes a b...",
+     "url": "https://latent.space/p/goodfire-2/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "justianbuilds/OpenPersonGS: Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA\u2026",
+     "summary": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+     "url": "https://github.com/justianbuilds/OpenPersonGS",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-27T06:05+00:00",
+  "window_start": "2026-12-26T22:07+00:00",
+  "window_end": "2026-12-27T06:05+00:00",
+  "candidate_count": 12,
+  "model": "free (no LLM)"
+ }
+}
