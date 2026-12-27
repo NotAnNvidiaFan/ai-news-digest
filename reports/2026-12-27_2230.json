@@ -1,0 +1,85 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+   "why_it_matters": "",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch AI"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "You Had No Taste Before AI",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51077529",
+     "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "AI debt insurance cost surges to record level",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51077249",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Things AI won't do in 2027",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51077159",
+     "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51076993",
+     "url": "https://news.ycombinator.com/item?id=51076993",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [
+    {
+     "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch AI"
+    },
+    {
+     "headline": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source": "TechCrunch AI"
+    }
+   ],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "Sunday assorted links",
+     "summary": "1. \u201cMiddleware is over.\u201d 2. Arnold Kling AI predictions for 2027. 3. \u201cif AIs were in general capable of pretending to be good all the time, but weren\u2019t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "Ode to a Wedding",
+     "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+     "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+     "source": "Don't Worry About the Vase"
+    },
+    {
+     "headline": "Heman10x-NGU/llama.blood: llama.cpp, rebuilt in Blood \u2014 Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+     "summary": "llama.cpp, rebuilt in Blood \u2014 Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+     "url": "https://github.com/Heman10x-NGU/llama.blood",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-27T22:30+00:00",
+  "window_start": "2026-12-27T18:08+00:00",
+  "window_end": "2026-12-27T22:30+00:00",
+  "candidate_count": 9,
+  "model": "free (no LLM)"
+ }
+}
