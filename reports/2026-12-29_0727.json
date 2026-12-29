@@ -1,0 +1,90 @@
+{
+ "digest": {
+  "overview": "Free-mode digest: candidates grouped by type (LLM synthesis disabled).",
+  "quiet_window": false,
+  "top_story": {
+   "headline": "[AINews] #DeClaude \u2014 Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "summary": "December 28, 2026 \u2014 Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+   "why_it_matters": "",
+   "url": "https://latent.space/p/ainews-declaude/",
+   "source": "Latent Space"
+  },
+  "sentiment": null,
+  "sections": {
+   "model_releases": [
+    {
+     "headline": "AI Is Making Everything Sound the Same",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51099528",
+     "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "rm -rf /usr (2011)",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51099356",
+     "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Every \"rogue AI\" incident was prompted to go rogue",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51098769",
+     "url": "https://emeraldbook.org/news/dec-2526-2/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51098063",
+     "url": "https://facebookresearch.github.io/DeFormer/",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "Removing a fraud prevention test from Claude",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51097445",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "source": "Hacker News"
+    },
+    {
+     "headline": "American companies must protect 'open-weight' AI from regulatory capture",
+     "summary": "Hacker News discussion: https://news.ycombinator.com/item?id=51096430",
+     "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+     "source": "Hacker News"
+    }
+   ],
+   "frontier_labs": [],
+   "influencer_takes": [],
+   "research_radar": [
+    {
+     "headline": "[AINews] #DeClaude \u2014 Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+     "summary": "December 28, 2026 \u2014 Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+     "url": "https://latent.space/p/ainews-declaude/",
+     "source": "Latent Space"
+    },
+    {
+     "headline": "How economists will be reemployed",
+     "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa\u2019s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk\u2019s DOGE shake-up put him out of a job last\u2026",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed",
+     "source": "Marginal Revolution"
+    },
+    {
+     "headline": "hawerjamon/graphify: What is graphify?",
+     "summary": "What is graphify?",
+     "url": "https://github.com/hawerjamon/graphify",
+     "source": "GitHub Trending"
+    },
+    {
+     "headline": "binkljinokef/codex-prompts: Codex\u63d0\u793a\u8bcd \u2014 A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
+     "summary": "Codex\u63d0\u793a\u8bcd \u2014 A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
+     "url": "https://github.com/binkljinokef/codex-prompts",
+     "source": "GitHub Trending"
+    }
+   ]
+  },
+  "raw_mode": true
+ },
+ "meta": {
+  "generated_at": "2026-12-29T07:27+00:00",
+  "window_start": "2026-12-28T22:46+00:00",
+  "window_end": "2026-12-29T07:27+00:00",
+  "candidate_count": 10,
+  "model": "free (no LLM)"
+ }
+}
